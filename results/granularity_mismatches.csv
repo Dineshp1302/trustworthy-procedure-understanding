@@ -1,0 +1,313 @@
+seq,m_start,m_end,m_verb,m_this,m_that,m_label,c_start,c_end,c_action,c_verb,c_noun,iou,exact_boundaries,object_agreement,verb_agrees
+nusar-2021_action_both_9012-c06d_9012_user_id_2021-02-18_121034,6710,6732,detach,water tank,chassis,correction,6710.0,6814.0,attach base,attach,base,0.212,False,different object,False
+nusar-2021_action_both_9013-a28_9013_user_id_2021-02-02_134923,2748,2778,attach,interior,chassis,correct,2639.0,3054.0,screw interior,screw,interior,0.072,False,noun = this,False
+nusar-2021_action_both_9013-b01a_9013_user_id_2021-02-02_135446,9506,9557,detach,bucket,arm,mistake,7824.0,9875.0,attach bucket,attach,bucket,0.025,False,noun = this,False
+nusar-2021_action_both_9013-b01a_9013_user_id_2021-02-02_135446,9557,9875,attach,bucket,arm,correct,7824.0,9875.0,attach bucket,attach,bucket,0.155,False,noun = this,True
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,7822,8023,attach,interior,cabin,correct,7822.0,7920.0,attach interior,attach,interior,0.488,False,noun = this,True
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,8023,8091,detach,base,chassis,correction,7920.0,8333.0,attach cabin,attach,cabin,0.165,False,different object,False
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,8091,8163,attach,interior,chassis,correct,7920.0,8333.0,attach cabin,attach,cabin,0.174,False,different object,True
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,8163,8333,attach,base,chassis,correct,7920.0,8333.0,attach cabin,attach,cabin,0.412,False,different object,True
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,11109,11220,detach,rear roof,transport cabin,correction,11109.0,11542.0,attach door,attach,door,0.256,False,different object,False
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,11460,11542,attach,rear roof,transport cabin,correct,11109.0,11542.0,attach door,attach,door,0.189,False,different object,True
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,11542,11590,attach,transport cabin,base,mistake,11542.0,11639.0,attach transport cabin,attach,transport cabin,0.495,False,noun = this,True
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,11590,11610,detach,transport cabin,base,correction,11542.0,11639.0,attach transport cabin,attach,transport cabin,0.206,False,noun = this,False
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,11610,11655,detach,door,transport cabin,mistake,11542.0,11639.0,attach transport cabin,attach,transport cabin,0.257,False,noun = that,False
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,11655,11760,attach,transport cabin,base,correct,11639.0,11711.0,detach transport cabin,detach,transport cabin,0.463,False,noun = this,False
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,11900,11940,detach,rear roof,transport cabin,mistake,11711.0,12085.0,attach transport cabin,attach,transport cabin,0.107,False,noun = that,False
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,11940,11967,attach,door,transport cabin,correct,11711.0,12085.0,attach transport cabin,attach,transport cabin,0.072,False,noun = that,True
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,11967,12015,attach,rear roof,transport cabin,correct,11711.0,12085.0,attach transport cabin,attach,transport cabin,0.128,False,noun = that,True
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,13501,13544,attach,transport cabin,base,correct,13501.0,13598.0,attach transport cabin,attach,transport cabin,0.443,False,noun = this,True
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,13544,13581,detach,door,transport cabin,mistake,13501.0,13598.0,attach transport cabin,attach,transport cabin,0.381,False,noun = that,False
+nusar-2021_action_both_9013-c09c_9013_user_id_2021-02-24_113951,13581,13598,detach,rear roof,transport cabin,mistake,13501.0,13598.0,attach transport cabin,attach,transport cabin,0.175,False,noun = that,False
+nusar-2021_action_both_9014-b05a_9014_user_id_2021-02-02_144248,11919,11960,attach,turntable base,interior,correct,11919.0,12002.0,attempt to attach turntable base,attempt to attach,turntable base,0.494,False,noun = this,False
+nusar-2021_action_both_9014-b05a_9014_user_id_2021-02-02_144248,11960,11997,detach,turntable base,interior,mistake,11919.0,12002.0,attempt to attach turntable base,attempt to attach,turntable base,0.446,False,noun = this,False
+nusar-2021_action_both_9014-b05a_9014_user_id_2021-02-02_144248,19691,19730,detach,arm,boom,mistake,19293.0,19794.0,attempt to attach bucket,attempt to attach,bucket,0.078,False,different object,False
+nusar-2021_action_both_9015-c03a_9015_user_id_2021-02-02_163503,6451,6509,detach,arm connector,excavator arm,correction,5989.0,6509.0,detach excavator arm,detach,excavator arm,0.112,False,noun = that,True
+nusar-2021_action_both_9015-c04a_9015_user_id_2021-02-02_164257,6548,6597,detach,boom,arm connector,mistake,6233.0,6602.0,attach excavator arm,attach,excavator arm,0.133,False,different object,False
+nusar-2021_action_both_9015-c04a_9015_user_id_2021-02-02_164257,6602,6693,detach,arm connector,chassis,mistake,6602.0,6940.0,detach arm connector,detach,arm connector,0.269,False,noun = this,True
+nusar-2021_action_both_9015-c04a_9015_user_id_2021-02-02_164257,6693,6764,attach,arm connector,chassis,correct,6602.0,6940.0,detach arm connector,detach,arm connector,0.21,False,noun = this,False
+nusar-2021_action_both_9015-c04a_9015_user_id_2021-02-02_164257,6907,6940,detach,arm connector,chassis,mistake,6602.0,6940.0,detach arm connector,detach,arm connector,0.098,False,noun = this,True
+nusar-2021_action_both_9015-c04a_9015_user_id_2021-02-02_164257,7424,7457,detach,cabin,chassis,correction,7086.0,7457.0,attempt to attach cabin,attempt to attach,cabin,0.089,False,noun = this,False
+nusar-2021_action_both_9015-c04a_9015_user_id_2021-02-02_164257,14534,14614,detach,bumper,cabin,mistake,14481.0,16140.0,inspect toy,inspect,toy,0.048,False,different object,False
+nusar-2021_action_both_9015-c10c_9015_user_id_2021-02-02_165955,8924,9025,detach,interior,chassis,mistake,8570.0,9030.0,attempt to attach interior,attempt to attach,interior,0.22,False,noun = this,False
+nusar-2021_action_both_9015-c10c_9015_user_id_2021-02-02_165955,9556,9578,detach,interior,chassis,mistake,9556.0,9650.0,detach water tank,detach,water tank,0.234,False,different object,True
+nusar-2021_action_both_9015-c10c_9015_user_id_2021-02-02_165955,13664,13699,detach,water tank,chassis,correction,11121.0,13699.0,attempt to attach water tank,attempt to attach,water tank,0.014,False,noun = this,False
+nusar-2021_action_both_9015-c10c_9015_user_id_2021-02-02_165955,14463,14529,detach,water tank,chassis,correction,14486.0,14849.0,inspect toy,inspect,toy,0.111,False,different object,False
+nusar-2021_action_both_9015-c10c_9015_user_id_2021-02-02_165955,15042,15068,detach,interior,chassis,mistake,15042.0,17159.0,attempt to attach water tank,attempt to attach,water tank,0.012,False,different object,False
+nusar-2021_action_both_9015-c10c_9015_user_id_2021-02-02_165955,17805,17832,detach,water tank,chassis,correction,17634.0,17832.0,attempt to attach water tank,attempt to attach,water tank,0.136,False,noun = this,False
+nusar-2021_action_both_9015-c10c_9015_user_id_2021-02-02_165955,18250,18281,detach,water tank,chassis,correction,17930.0,18281.0,attempt to attach water tank,attempt to attach,water tank,0.088,False,noun = this,False
+nusar-2021_action_both_9015-c10c_9015_user_id_2021-02-02_165955,19311,19455,attach,water tank,water tank,correct,18820.0,19455.0,attach water tank,attach,water tank,0.227,False,noun = this,True
+nusar-2021_action_both_9015-c10c_9015_user_id_2021-02-02_165955,20532,20557,detach,cabin,interior,correction,20392.0,20557.0,attempt to attach cabin,attempt to attach,cabin,0.152,False,noun = this,False
+nusar-2021_action_both_9015-c10c_9015_user_id_2021-02-02_165955,20978,21138,detach,roof,cabin,mistake,20807.0,21138.0,attempt to attach roof,attempt to attach,roof,0.483,False,noun = this,False
+nusar-2021_action_both_9021-b05c_9021_user_id_2021-02-23_094649,8533,8591,detach,cabin,interior,correction,8565.0,8696.0,unscrew chassis,unscrew,chassis,0.16,False,different object,False
+nusar-2021_action_both_9021-b05c_9021_user_id_2021-02-23_094649,8894,8930,detach,cabin,interior,correction,8724.0,9001.0,attempt to attach cabin,attempt to attach,cabin,0.13,False,noun = this,False
+nusar-2021_action_both_9023-a03_9023_user_id_2021-02-03_131031,6431,6461,detach,body,chassis,mistake,6194.0,6461.0,attempt to attach body,attempt to attach,body,0.112,False,noun = this,False
+nusar-2021_action_both_9023-a03_9023_user_id_2021-02-23_133018,6085,6123,detach,cabin,chassis,correction,6109.0,6158.0,detach cabin,detach,cabin,0.192,False,noun = this,True
+nusar-2021_action_both_9023-b05d_9023_user_id_2021-02-03_134815,6414,6450,detach,cabin,chassis,correction,6320.0,6456.0,attempt to attach cabin,attempt to attach,cabin,0.265,False,noun = this,False
+nusar-2021_action_both_9023-b05d_9023_user_id_2021-02-03_134815,6908,6959,attach,cabin,chassis,mistake,6909.0,7347.0,attempt to attach cabin,attempt to attach,cabin,0.114,False,noun = this,False
+nusar-2021_action_both_9023-b05d_9023_user_id_2021-02-03_134815,7325,7347,detach,cabin,chassis,correction,6909.0,7347.0,attempt to attach cabin,attempt to attach,cabin,0.05,False,noun = this,False
+nusar-2021_action_both_9023-c09c_9023_user_id_2021-02-03_133550,6998,7027,detach,interior,chassis,correction,6626.0,7027.0,attempt to attach cabin,attempt to attach,cabin,0.072,False,different object,False
+nusar-2021_action_both_9023-c09c_9023_user_id_2021-02-03_133550,7076,7115,detach,cabin,interior,mistake,7076.0,7479.0,attach interior,attach,interior,0.097,False,noun = that,False
+nusar-2021_action_both_9023-c09c_9023_user_id_2021-02-03_133550,8342,8365,detach,bumper,roof,correction,8177.0,8365.0,attempt to attach bumper,attempt to attach,bumper,0.122,False,noun = this,False
+nusar-2021_action_both_9024-b08b_9024_user_id_2021-02-03_141607,8398,8405,detach,roof,body,correction,8088.0,8405.0,attempt to attach roof,attempt to attach,roof,0.022,False,noun = this,False
+nusar-2021_action_both_9024-c09b_9024_user_id_2021-02-03_143716,8387,8521,attach,interior,chassis,mistake,8387.0,8710.0,attempt to attach cabin,attempt to attach,cabin,0.415,False,different object,False
+nusar-2021_action_both_9024-c09b_9024_user_id_2021-02-03_143716,10074,10134,detach,cabin,interior,mistake,10074.0,10263.0,attach interior,attach,interior,0.317,False,noun = that,False
+nusar-2021_action_both_9024-c09b_9024_user_id_2021-02-03_143716,10643,10687,detach,cabin,interior,mistake,10635.0,10747.0,attach interior,attach,interior,0.393,False,noun = that,False
+nusar-2021_action_both_9024-c09b_9024_user_id_2021-02-03_143716,10710,10747,attach,interior,cabin,correct,10635.0,10747.0,attach interior,attach,interior,0.33,False,noun = this,True
+nusar-2021_action_both_9024-c09b_9024_user_id_2021-02-03_143716,11388,11435,detach,interior,chassis,correction,10747.0,11435.0,attempt to attach cabin,attempt to attach,cabin,0.068,False,different object,False
+nusar-2021_action_both_9024-c09b_9024_user_id_2021-02-23_152108,4555,4762,attach,water tank,water tank,correct,4050.0,4762.0,attach water tank,attach,water tank,0.291,False,noun = this,True
+nusar-2021_action_both_9024-c11a_9024_user_id_2021-02-03_144917,6953,7073,detach,bumper,body,correction,6953.0,7412.0,attach nut,attach,nut,0.261,False,different object,False
+nusar-2021_action_both_9025-c05a_9025_user_id_2021-02-03_155604,12407,12789,attach,boom,boom,correct,12407.0,13934.0,attach arm,attach,arm,0.25,False,different object,True
+nusar-2021_action_both_9025-c05a_9025_user_id_2021-02-03_155604,12789,13099,attach,arm,boom,correct,12407.0,13934.0,attach arm,attach,arm,0.203,False,noun = this,True
+nusar-2021_action_both_9025-c05a_9025_user_id_2021-02-18_102043,9786,9894,detach,bucket,arm,mistake,9197.0,10338.0,attach bucket,attach,bucket,0.095,False,noun = this,False
+nusar-2021_action_both_9026-b04b_9026_user_id_2021-02-03_163855,7360,7398,attach,bumper,body,mistake,7360.0,9719.0,attach body,attach,body,0.016,False,noun = that,True
+nusar-2021_action_both_9026-b08a_9026_user_id_2021-02-03_165029,6950,7050,attach,chassis,interior,correct,6033.0,7466.0,attach chassis,attach,chassis,0.07,False,noun = this,True
+nusar-2021_action_both_9031-b01b_9031_user_id_2021-02-04_102950,15839,16007,attach,nut,arm,correct,15839.0,16635.0,attach arm connector,attach,arm connector,0.211,False,different object,True
+nusar-2021_action_both_9031-b01b_9031_user_id_2021-02-04_102950,16007,16045,detach,nut,arm,mistake,15839.0,16635.0,attach arm connector,attach,arm connector,0.048,False,different object,False
+nusar-2021_action_both_9031-b01b_9031_user_id_2021-02-04_102950,16111,16173,attach,arm,nut,correct,15839.0,16635.0,attach arm connector,attach,arm connector,0.078,False,different object,True
+nusar-2021_action_both_9031-c04d_9031_user_id_2021-02-04_104130,6834,6853,detach,body,chassis,correction,6777.0,6853.0,attempt to attach body,attempt to attach,body,0.25,False,noun = this,False
+nusar-2021_action_both_9031-c06c_9031_user_id_2021-02-23_164844,10461,10492,detach,turntable base,base,correction,10121.0,10492.0,attempt to attach turntable base,attempt to attach,turntable base,0.084,False,noun = this,False
+nusar-2021_action_both_9031-c06c_9031_user_id_2021-02-23_164844,11784,11893,detach,turntable base,base,correction,11499.0,11899.0,attempt to attach turntable base,attempt to attach,turntable base,0.273,False,noun = this,False
+nusar-2021_action_both_9032-b04a_9032_user_id_2021-02-04_113248,10135,10144,detach,interior,chassis,correction,9979.0,10192.0,attach cabin,attach,cabin,0.042,False,different object,False
+nusar-2021_action_both_9032-b04a_9032_user_id_2021-02-04_113248,10144,10190,detach,body,chassis,correction,9979.0,10192.0,attach cabin,attach,cabin,0.216,False,different object,False
+nusar-2021_action_both_9032-b04a_9032_user_id_2021-02-04_113248,10190,10200,detach,arm connector,chassis,correction,10192.0,10697.0,attach arm,attach,arm,0.016,False,different object,False
+nusar-2021_action_both_9032-b04a_9032_user_id_2021-02-04_113248,10200,10247,attach,interior,chassis,correct,10192.0,10697.0,attach arm,attach,arm,0.093,False,different object,True
+nusar-2021_action_both_9032-b04a_9032_user_id_2021-02-04_113248,10247,10373,attach,body,chassis,correct,10192.0,10697.0,attach arm,attach,arm,0.25,False,different object,True
+nusar-2021_action_both_9032-c06f_9032_user_id_2021-02-04_114322,13732,13852,detach,sound module,cabin,mistake,12810.0,13852.0,attach wheel,attach,wheel,0.115,False,different object,False
+nusar-2021_action_both_9032-c06f_9032_user_id_2021-02-04_114322,14474,14506,detach,sound module,cabin,mistake,13951.0,14895.0,attach wheel,attach,wheel,0.034,False,different object,False
+nusar-2021_action_both_9032-c07a_9032_user_id_2021-02-04_115644,5806,5892,attach,cabin,chassis,mistake,5558.0,5892.0,attach cabin,attach,cabin,0.257,False,noun = this,True
+nusar-2021_action_both_9032-c07a_9032_user_id_2021-02-04_115644,9406,9459,detach,arm,boom,mistake,7486.0,9508.0,attach arm,attach,arm,0.026,False,noun = this,False
+nusar-2021_action_both_9032-c07a_9032_user_id_2021-02-04_115644,11926,11953,detach,arm,boom,mistake,9948.0,11953.0,attempt to attach arm,attempt to attach,arm,0.013,False,noun = this,False
+nusar-2021_action_both_9032-c07a_9032_user_id_2021-02-04_115644,13140,13187,detach,bucket,arm,mistake,13140.0,13648.0,attach arm,attach,arm,0.093,False,noun = that,False
+nusar-2021_action_both_9032-c07a_9032_user_id_2021-02-04_115644,15790,15828,detach,body,chassis,mistake,14708.0,15847.0,unscrew chassis,unscrew,chassis,0.033,False,noun = that,False
+nusar-2021_action_both_9033-a30_9033_user_id_2021-02-04_132852,15610,15779,detach,wheel,chassis,mistake,12618.0,15801.0,attempt to attach wheel,attempt to attach,wheel,0.053,False,noun = this,False
+nusar-2021_action_both_9033-b04d_9033_user_id_2021-02-18_141950,7385,7412,detach,arm connector,chassis,mistake,7178.0,7412.0,attempt to attach arm connector,attempt to attach,arm connector,0.115,False,noun = this,False
+nusar-2021_action_both_9033-c02a_9033_user_id_2021-02-04_140532,11806,11864,attach,cabin,interior,correct,11601.0,11864.0,unscrew body,unscrew,body,0.221,False,different object,False
+nusar-2021_action_both_9033-c02a_9033_user_id_2021-02-04_140532,14098,14147,attach,arm,boom,correct,13443.0,14451.0,attach arm,attach,arm,0.049,False,noun = this,True
+nusar-2021_action_both_9033-c02a_9033_user_id_2021-02-04_140532,21509,21527,detach,boom,arm connector,mistake,21476.0,21527.0,detach arm connector,detach,arm connector,0.353,False,noun = that,True
+nusar-2021_action_both_9033-c02a_9033_user_id_2021-02-18_143949,6494,6522,detach,body,chassis,mistake,6304.0,6522.0,attempt to attach body,attempt to attach,body,0.128,False,noun = this,False
+nusar-2021_action_both_9033-c02a_9033_user_id_2021-02-18_143949,6522,6593,detach,interior,chassis,mistake,6522.0,6998.0,attach cabin,attach,cabin,0.149,False,different object,False
+nusar-2021_action_both_9033-c06a_9033_user_id_2021-02-18_144743,6448,6535,attach,light,cabin,correct,,,,,,0.0,False,no coarse match,False
+nusar-2021_action_both_9033-c12e_9033_user_id_2021-02-18_150129,5989,6019,detach,interior,chassis,correction,5700.0,6240.0,attach cabin,attach,cabin,0.056,False,different object,False
+nusar-2021_action_both_9034-b04c_9034_user_id_2021-02-04_155013,7239,7270,detach,bumper,body,mistake,7249.0,7706.0,attach bumper,attach,bumper,0.045,False,noun = this,False
+nusar-2021_action_both_9034-b04c_9034_user_id_2021-02-04_155013,8263,8300,attach,body,chassis,correct,7706.0,8427.0,attach cabin,attach,cabin,0.051,False,different object,True
+nusar-2021_action_both_9034-b04c_9034_user_id_2021-02-23_173159,5925,5970,detach,arm connector,chassis,mistake,5812.0,5959.0,attach body,attach,body,0.215,False,different object,False
+nusar-2021_action_both_9034-b04c_9034_user_id_2021-02-23_173159,6635,6681,attach,arm,arm,correct,6369.0,6681.0,attach arm,attach,arm,0.147,False,noun = this,True
+nusar-2021_action_both_9034-b04c_9034_user_id_2021-02-23_173159,7629,7817,attach,arm,boom,correct,7629.0,8583.0,attach jackhammer arm,attach,jackhammer arm,0.197,False,different object,True
+nusar-2021_action_both_9034-c08b_9034_user_id_2021-02-04_161726,7132,7159,detach,bumper,cabin,correction,7073.0,7228.0,attach cabin,attach,cabin,0.174,False,noun = that,False
+nusar-2021_action_both_9034-c08b_9034_user_id_2021-02-04_161726,7159,7228,attach,cabin,interior,correct,7073.0,7228.0,attach cabin,attach,cabin,0.445,False,noun = this,True
+nusar-2021_action_both_9035-c02c_9035_user_id_2021-02-18_153533,6075,6145,detach,body,chassis,correction,5996.0,6145.0,attempt to attach body,attempt to attach,body,0.47,False,noun = this,False
+nusar-2021_action_both_9035-c02c_9035_user_id_2021-02-18_153533,7673,7864,attach,arm connector,chassis,mistake,7673.0,8189.0,attach arm connector,attach,arm connector,0.37,False,noun = this,True
+nusar-2021_action_both_9035-c02c_9035_user_id_2021-02-18_153533,7864,7963,detach,arm connector,chassis,correction,7673.0,8189.0,attach arm connector,attach,arm connector,0.192,False,noun = this,False
+nusar-2021_action_both_9035-c02c_9035_user_id_2021-02-18_153533,7963,8173,attach,arm connector,push frame,correct,7673.0,8189.0,attach arm connector,attach,arm connector,0.407,False,noun = this,True
+nusar-2021_action_both_9035-c07b_9035_user_id_2021-02-04_171214,8830,8859,detach,bumper,interior,correction,8830.0,9477.0,attach interior,attach,interior,0.045,False,noun = that,False
+nusar-2021_action_both_9035-c07b_9035_user_id_2021-02-18_154148,6996,7036,detach,cabin,chassis,mistake,6886.0,7036.0,detach cabin,detach,cabin,0.267,False,noun = this,True
+nusar-2021_action_both_9035-c08c_9035_user_id_2021-02-04_172543,11606,11663,detach,door,transport cabin,mistake,11626.0,12049.0,attach door,attach,door,0.084,False,noun = this,False
+nusar-2021_action_both_9035-c08c_9035_user_id_2021-02-04_172543,11663,11723,detach,transport cabin,base,correct,11626.0,12049.0,attach door,attach,door,0.142,False,different object,False
+nusar-2021_action_both_9035-c14a_9035_user_id_2021-02-18_164650,7484,7510,detach,rear body,interior,mistake,7484.0,7648.0,detach body,detach,body,0.159,False,different object,True
+nusar-2021_action_both_9035-c14a_9035_user_id_2021-02-18_164650,7510,7566,detach,interior,cabin,mistake,7484.0,7648.0,detach body,detach,body,0.341,False,different object,True
+nusar-2021_action_both_9035-c14a_9035_user_id_2021-02-18_164650,9411,9449,detach,bumper,chassis,correction,8799.0,9449.0,attempt to attach bumper,attempt to attach,bumper,0.058,False,noun = this,False
+nusar-2021_action_both_9036-b08c_9036_user_id_2021-02-17_163111,9209,9270,detach,arm connector,arm,mistake,9251.0,9294.0,attempt to attach cabin,attempt to attach,cabin,0.224,False,different object,False
+nusar-2021_action_both_9036-b08c_9036_user_id_2021-02-17_163111,9451,9500,detach,cabin,interior,mistake,9294.0,9602.0,attempt to attach bulldozer arm,attempt to attach,bulldozer arm,0.159,False,different object,False
+nusar-2021_action_both_9036-b08c_9036_user_id_2021-02-17_163111,9563,9602,detach,arm,interior,correction,9294.0,9602.0,attempt to attach bulldozer arm,attempt to attach,bulldozer arm,0.127,False,different object,False
+nusar-2021_action_both_9036-b08c_9036_user_id_2021-02-17_163111,9971,10607,attach,arm,interior,mistake,9971.0,11820.0,attach arm,attach,arm,0.344,False,noun = this,True
+nusar-2021_action_both_9036-b08c_9036_user_id_2021-02-17_163111,10607,10646,detach,arm,interior,correction,9971.0,11820.0,attach arm,attach,arm,0.021,False,noun = this,False
+nusar-2021_action_both_9036-b08c_9036_user_id_2021-02-17_163111,11820,11846,attach,arm connector,arm,correct,11820.0,12683.0,attach arm connector,attach,arm connector,0.03,False,noun = this,True
+nusar-2021_action_both_9036-b08c_9036_user_id_2021-02-17_163111,11846,11994,attach,arm connector,nut,correct,11820.0,12683.0,attach arm connector,attach,arm connector,0.171,False,noun = this,True
+nusar-2021_action_both_9036-c13b_9036_user_id_2021-02-18_094212,8240,8290,detach,step,chassis,mistake,8106.0,8290.0,detach cabin,detach,cabin,0.272,False,different object,True
+nusar-2021_action_both_9041-a16_9041_user_id_2021-02-05_095801,13800,13826,detach,base,chassis,correction,13623.0,13826.0,attempt to attach base,attempt to attach,base,0.128,False,noun = this,False
+nusar-2021_action_both_9041-b06d_9041_user_id_2021-02-05_102410,11251,11279,attach,mixer,mixer stand,correct,10789.0,11279.0,attach mixer,attach,mixer,0.057,False,noun = this,True
+nusar-2021_action_both_9042-c09c_9042_user_id_2021-02-17_102611,8686,8729,detach,bumper,chassis,correction,8556.0,8780.0,attempt to attach bumper,attempt to attach,bumper,0.192,False,noun = this,False
+nusar-2021_action_both_9043-a24_9043_user_id_2021-02-05_133010,7420,7459,detach,rocker panel,chassis,correction,7188.0,7459.0,attempt to attach rocker panel,attempt to attach,rocker panel,0.144,False,noun = this,False
+nusar-2021_action_both_9043-b05a_9043_user_id_2021-02-05_134455,12588,12749,attach,cabin,chassis,mistake,12588.0,12915.0,attempt to attach cabin,attempt to attach,cabin,0.492,False,noun = this,False
+nusar-2021_action_both_9043-b05a_9043_user_id_2021-02-05_134455,12749,12826,detach,cabin,chassis,correction,12588.0,12915.0,attempt to attach cabin,attempt to attach,cabin,0.235,False,noun = this,False
+nusar-2021_action_both_9043-b05a_9043_user_id_2021-02-05_134455,13716,13746,detach,bumper,chassis,correction,13586.0,13746.0,attempt to attach bumper,attempt to attach,bumper,0.188,False,noun = this,False
+nusar-2021_action_both_9043-b05a_9043_user_id_2021-02-05_134455,20829,20887,detach,boom,turntable top,mistake,20184.0,20860.0,attempt to attach excavator arm,attempt to attach,excavator arm,0.044,False,different object,False
+nusar-2021_action_both_9044-a08_9044_user_id_2021-02-05_154403,9121,9236,detach,cabin,chassis,mistake,9145.0,9466.0,detach wheel,detach,wheel,0.264,False,different object,True
+nusar-2021_action_both_9044-a08_9044_user_id_2021-02-19_083738,7503,7639,detach,crane arm,chassis,correction,7503.0,8026.0,attach cabin,attach,cabin,0.26,False,different object,False
+nusar-2021_action_both_9044-a09_9044_user_id_2021-02-05_155544,6325,6407,attach,cabin,chassis,mistake,6223.0,6463.0,attempt to attach interior,attempt to attach,interior,0.342,False,different object,False
+nusar-2021_action_both_9044-a09_9044_user_id_2021-02-05_155544,6407,6465,detach,cabin,chassis,correction,6223.0,6463.0,attempt to attach interior,attempt to attach,interior,0.231,False,different object,False
+nusar-2021_action_both_9044-a09_9044_user_id_2021-02-05_155544,6817,6869,detach,body,chassis,mistake,6463.0,6965.0,attempt to attach body,attempt to attach,body,0.104,False,noun = this,False
+nusar-2021_action_both_9044-a09_9044_user_id_2021-02-05_155544,6869,6965,attach,turnplate,body,correct,6463.0,6965.0,attempt to attach body,attempt to attach,body,0.191,False,noun = that,False
+nusar-2021_action_both_9044-a09_9044_user_id_2021-02-05_155544,7015,7049,detach,cabin,chassis,correction,6965.0,7049.0,attempt to attach cabin,attempt to attach,cabin,0.405,False,noun = this,False
+nusar-2021_action_both_9044-b01a_9044_user_id_2021-02-05_160818,11246,11304,attach,nut,interior,mistake,11148.0,11343.0,attempt to attach nut,attempt to attach,nut,0.297,False,noun = this,False
+nusar-2021_action_both_9044-b01a_9044_user_id_2021-02-05_160818,12750,12780,detach,nut,interior,correction,12750.0,13160.0,attempt to attach arm connector,attempt to attach,arm connector,0.073,False,different object,False
+nusar-2021_action_both_9044-b01a_9044_user_id_2021-02-05_160818,13186,13251,detach,arm connector,nut,mistake,13160.0,13744.0,attach nut,attach,nut,0.111,False,noun = that,False
+nusar-2021_action_both_9044-b01a_9044_user_id_2021-02-05_160818,16321,16386,detach,arm connector,nut,mistake,13744.0,16622.0,attach arm connector,attach,arm connector,0.023,False,noun = this,False
+nusar-2021_action_both_9044-b01a_9044_user_id_2021-02-19_085343,18347,18428,detach,arm connector,interior,correction,18300.0,19217.0,attempt to attach bulldozer arm,attempt to attach,bulldozer arm,0.088,False,different object,False
+nusar-2021_action_both_9044-b05b_9044_user_id_2021-02-19_091348,13480,13916,attach,turntable base,interior,correct,13480.0,14619.0,attach turntable base,attach,turntable base,0.383,False,noun = this,True
+nusar-2021_action_both_9044-b05b_9044_user_id_2021-02-19_091348,13916,13992,detach,turntable base,interior,mistake,13480.0,14619.0,attach turntable base,attach,turntable base,0.067,False,noun = this,False
+nusar-2021_action_both_9045-a23_9045_user_id_2021-02-05_165228,6634,6685,detach,body,chassis,mistake,6236.0,6671.0,attempt to attach body,attempt to attach,body,0.082,False,noun = this,False
+nusar-2021_action_both_9045-a23_9045_user_id_2021-02-05_165228,7044,7091,detach,body,chassis,mistake,6820.0,7108.0,attempt to attach body,attempt to attach,body,0.163,False,noun = this,False
+nusar-2021_action_both_9045-a23_9045_user_id_2021-02-05_165228,7733,7803,detach,body,chassis,mistake,7586.0,7848.0,attempt to attach body,attempt to attach,body,0.267,False,noun = this,False
+nusar-2021_action_both_9045-a23_9045_user_id_2021-02-05_165228,8237,8270,detach,engine cover,chassis,correction,7848.0,8270.0,attempt to attach engine cover,attempt to attach,engine cover,0.078,False,noun = this,False
+nusar-2021_action_both_9045-a23_9045_user_id_2021-02-05_165228,10229,10266,detach,engine cover,chassis,correction,9957.0,10266.0,attempt to attach engine cover,attempt to attach,engine cover,0.12,False,noun = this,False
+nusar-2021_action_both_9045-a23_9045_user_id_2021-02-05_165228,11799,11843,detach,engine cover,chassis,correction,11351.0,11838.0,attempt to attach engine cover,attempt to attach,engine cover,0.079,False,noun = this,False
+nusar-2021_action_both_9045-a23_9045_user_id_2021-02-05_165228,13598,13628,detach,engine cover,chassis,correction,12775.0,13628.0,attempt to attach engine cover,attempt to attach,engine cover,0.035,False,noun = this,False
+nusar-2021_action_both_9045-a23_9045_user_id_2021-02-05_165228,13985,14020,detach,body,chassis,correction,14002.0,14173.0,screw rocker panel,screw,rocker panel,0.096,False,different object,False
+nusar-2021_action_both_9045-a23_9045_user_id_2021-02-05_165228,14366,14403,detach,body,chassis,correction,14173.0,14403.0,attempt to attach body,attempt to attach,body,0.161,False,noun = this,False
+nusar-2021_action_both_9045-c03e_9045_user_id_2021-02-19_122426,4656,4656,detach,boom,arm connector,correction,,,,,,0.0,False,no coarse match,False
+nusar-2021_action_both_9045-c13e_9045_user_id_2021-02-19_134158,6128,6156,detach,base,chassis,correction,6033.0,6156.0,attempt to attach base,attempt to attach,base,0.228,False,noun = this,False
+nusar-2021_action_both_9046-c10b_9046_user_id_2021-02-22_111419,3805,4007,attach,base,dump bed,mistake,3805.0,4685.0,attach base,attach,base,0.23,False,noun = this,True
+nusar-2021_action_both_9046-c10b_9046_user_id_2021-02-22_111419,4007,4128,detach,base,dump bed,correction,3805.0,4685.0,attach base,attach,base,0.138,False,noun = this,False
+nusar-2021_action_both_9051-c12a_9051_user_id_2021-02-22_121059,5123,5137,detach,base,chassis,correction,4781.0,5137.0,attempt to attach base,attempt to attach,base,0.039,False,noun = this,False
+nusar-2021_action_both_9052-c13d_9052_user_id_2021-02-08_111738,8642,8676,detach,cabin,chassis,mistake,8520.0,8676.0,attempt to attach cabin,attempt to attach,cabin,0.218,False,noun = this,False
+nusar-2021_action_both_9052-c14a_9052_user_id_2021-02-25_170706,7591,7727,attach,body,base,correct,7212.0,7727.0,attach base,attach,base,0.264,False,noun = that,True
+nusar-2021_action_both_9053-c10b_9053_user_id_2021-02-08_143830,10211,10364,attach,dump bed,base,mistake,10211.0,10609.0,attach dump bed,attach,dump bed,0.384,False,noun = this,True
+nusar-2021_action_both_9053-c10b_9053_user_id_2021-02-08_143830,10364,10388,detach,dump bed,base,correction,10211.0,10609.0,attach dump bed,attach,dump bed,0.06,False,noun = this,False
+nusar-2021_action_both_9053-c10b_9053_user_id_2021-02-08_143830,11504,11659,attach,cylinder,dump bed,correct,10609.0,11934.0,attach cylinder,attach,cylinder,0.117,False,noun = this,True
+nusar-2021_action_both_9053-c12e_9053_user_id_2021-02-08_142744,8087,8546,detach,base,chassis,correction,7593.0,8396.0,attach base,attach,base,0.324,False,noun = this,False
+nusar-2021_action_both_9053-c12e_9053_user_id_2021-02-08_142744,8604,8617,detach,interior,chassis,mistake,8529.0,8617.0,attempt to attach interior,attempt to attach,interior,0.148,False,noun = this,False
+nusar-2021_action_both_9053-c12e_9053_user_id_2021-02-08_142744,9061,9102,detach,interior,chassis,mistake,8847.0,9112.0,attempt to attach interior,attempt to attach,interior,0.155,False,noun = this,False
+nusar-2021_action_both_9054-a14_9054_user_id_2021-02-08_152449,9209,9264,attach,base,chassis,correct,9169.0,9518.0,attempt to attach base,attempt to attach,base,0.158,False,noun = this,False
+nusar-2021_action_both_9054-a14_9054_user_id_2021-02-08_152449,9461,9503,detach,base,chassis,mistake,9169.0,9518.0,attempt to attach base,attempt to attach,base,0.12,False,noun = this,False
+nusar-2021_action_both_9054-c05a_9054_user_id_2021-02-08_160931,9051,9291,attach,arm,arm,correct,9051.0,9589.0,attach bucket,attach,bucket,0.446,False,different object,True
+nusar-2021_action_both_9054-c05a_9054_user_id_2021-02-08_160931,9589,10246,attach,boom,boom,correct,9589.0,11329.0,attempt to attach arm,attempt to attach,arm,0.378,False,different object,False
+nusar-2021_action_both_9054-c05a_9054_user_id_2021-02-08_160931,14324,14391,detach,cabin,rear body,correction,14235.0,14375.0,attempt to attach cabin,attempt to attach,cabin,0.327,False,noun = this,False
+nusar-2021_action_both_9054-c05a_9054_user_id_2021-02-08_160931,21902,21930,detach,arm,boom,mistake,21909.0,22161.0,attach bucket,attach,bucket,0.081,False,different object,False
+nusar-2021_action_both_9054-c11a_9054_user_id_2021-02-08_162610,9327,9399,detach,rear bumper,body,correction,8656.0,9387.0,attempt to attach bumper,attempt to attach,bumper,0.081,False,different object,False
+nusar-2021_action_both_9054-c11a_9054_user_id_2021-02-08_162610,14605,14665,detach,bumper,body,correction,14624.0,15054.0,attempt to attach nut,attempt to attach,nut,0.091,False,different object,False
+nusar-2021_action_both_9054-c11a_9054_user_id_2021-02-08_162610,18497,18534,detach,nut,body,mistake,18518.0,18610.0,attempt to attach body,attempt to attach,body,0.142,False,noun = that,False
+nusar-2021_action_both_9055-b08b_9055_user_id_2021-02-09_100238,6135,6219,attach,interior,cabin,correct,6135.0,6469.0,attach interior,attach,interior,0.251,False,noun = this,True
+nusar-2021_action_both_9055-b08b_9055_user_id_2021-02-09_100238,6219,6261,detach,cabin,roof,mistake,6135.0,6469.0,attach interior,attach,interior,0.126,False,different object,False
+nusar-2021_action_both_9055-c06e_9055_user_id_2021-02-09_100939,17840,17870,detach,cabin,interior,mistake,13345.0,18025.0,attach excavator arm,attach,excavator arm,0.006,False,different object,False
+nusar-2021_action_both_9055-c06e_9055_user_id_2021-02-09_100939,17870,17911,detach,base,chassis,mistake,13345.0,18025.0,attach excavator arm,attach,excavator arm,0.009,False,different object,False
+nusar-2021_action_both_9055-c06e_9055_user_id_2021-02-09_100939,17911,18028,attach,base,chassis,correct,13345.0,18025.0,attach excavator arm,attach,excavator arm,0.024,False,different object,True
+nusar-2021_action_both_9055-c06e_9055_user_id_2021-02-24_105542,5682,5706,detach,base,turntable base,correction,4674.0,5706.0,attempt to attach base,attempt to attach,base,0.023,False,noun = this,False
+nusar-2021_action_both_9056-b08a_9056_user_id_2021-02-22_141934,8522,8599,detach,body,chassis,correction,8110.0,8642.0,attempt to attach body,attempt to attach,body,0.145,False,noun = this,False
+nusar-2021_action_both_9056-b08a_9056_user_id_2021-02-22_141934,11006,11055,detach,body,chassis,mistake,11006.0,11362.0,attach body,attach,body,0.138,False,noun = this,False
+nusar-2021_action_both_9056-b08a_9056_user_id_2021-02-22_141934,15350,15617,attach,arm,boom,correct,12647.0,15816.0,attach arm,attach,arm,0.084,False,noun = this,True
+nusar-2021_action_both_9056-c09a_9056_user_id_2021-02-22_140419,6972,7080,detach,base,chassis,correction,6972.0,7229.0,attach interior,attach,interior,0.42,False,different object,False
+nusar-2021_action_both_9056-c09a_9056_user_id_2021-02-22_140419,7229,7350,attach,cabin,interior,correct,7229.0,7506.0,attach cabin,attach,cabin,0.437,False,noun = this,True
+nusar-2021_action_both_9056-c09a_9056_user_id_2021-02-22_140419,7350,7470,attach,base,chassis,correct,7229.0,7506.0,attach cabin,attach,cabin,0.433,False,different object,True
+nusar-2021_action_both_9056-c09a_9056_user_id_2021-02-22_140419,9134,9164,detach,dump bed,base,correction,9112.0,10680.0,attach cylinder,attach,cylinder,0.019,False,different object,False
+nusar-2021_action_both_9056-c10b_9056_user_id_2021-02-09_105117,9654,9660,detach,base,chassis,correction,9654.0,12121.0,attach wheel,attach,wheel,0.002,False,different object,False
+nusar-2021_action_both_9056-c10b_9056_user_id_2021-02-09_105117,15174,15227,detach,base,chassis,correction,14352.0,15327.0,attempt to attach base,attempt to attach,base,0.054,False,noun = this,False
+nusar-2021_action_both_9056-c10b_9056_user_id_2021-02-09_105117,18563,18606,detach,dump bed,chassis,correction,18143.0,18606.0,attempt to attach dump bed,attempt to attach,dump bed,0.093,False,noun = this,False
+nusar-2021_action_both_9056-c10b_9056_user_id_2021-02-09_105117,25751,25800,detach,base,chassis,mistake,25751.0,25967.0,attach base,attach,base,0.227,False,noun = this,False
+nusar-2021_action_both_9056-c10b_9056_user_id_2021-02-09_105117,29024,29040,detach,dump bed,chassis,correction,29024.0,29772.0,inspect toy,inspect,toy,0.021,False,different object,False
+nusar-2021_action_both_9056-c10b_9056_user_id_2021-02-09_105117,30092,30120,detach,dump bed,chassis,correction,30092.0,30556.0,inspect toy,inspect,toy,0.06,False,different object,False
+nusar-2021_action_both_9056-c10b_9056_user_id_2021-02-09_105117,30822,30840,detach,dump bed,chassis,correction,30822.0,31934.0,attach base,attach,base,0.016,False,different object,False
+nusar-2021_action_both_9056-c10b_9056_user_id_2021-02-09_105117,35978,36000,attach,cylinder,dump bed,correct,35978.0,36260.0,inspect dump bed,inspect,dump bed,0.078,False,noun = that,False
+nusar-2021_action_both_9056-c10b_9056_user_id_2021-02-09_105117,41898,41910,detach,base,chassis,correction,41898.0,42548.0,detach base,detach,base,0.018,False,noun = this,True
+nusar-2021_action_both_9056-c10b_9056_user_id_2021-02-09_105117,43110,43140,detach,base,chassis,correction,43110.0,43708.0,inspect toy,inspect,toy,0.05,False,different object,False
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,9070,9250,attach,bumper,body,correct,9070.0,9561.0,attach bumper,attach,bumper,0.367,False,noun = this,True
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,9250,9300,detach,interior,chassis,mistake,9070.0,9561.0,attach bumper,attach,bumper,0.102,False,different object,False
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,9697,9715,detach,bumper,body,mistake,9561.0,10419.0,screw chassis,screw,chassis,0.021,False,different object,False
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,9715,9773,attach,bumper,body,correct,9561.0,10419.0,screw chassis,screw,chassis,0.068,False,different object,False
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,12031,12101,attach,cabin,interior,mistake,12031.0,12210.0,attempt to attach cabin,attempt to attach,cabin,0.391,False,noun = this,False
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,12805,12829,detach,interior,chassis,correction,12415.0,12848.0,attempt to attach cabin,attempt to attach,cabin,0.055,False,different object,False
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,12829,12869,detach,interior,cabin,mistake,12848.0,13035.0,detach arm connector,detach,arm connector,0.102,False,different object,True
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,13168,13204,attach,cabin,interior,mistake,13154.0,14066.0,attempt to attach cabin,attempt to attach,cabin,0.039,False,noun = this,False
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,13204,13256,detach,cabin,interior,correction,13154.0,14066.0,attempt to attach cabin,attempt to attach,cabin,0.057,False,noun = this,False
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,13256,13266,detach,interior,chassis,mistake,13154.0,14066.0,attempt to attach cabin,attempt to attach,cabin,0.011,False,different object,False
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,13266,13374,attach,interior,cabin,correct,13154.0,14066.0,attempt to attach cabin,attempt to attach,cabin,0.118,False,noun = that,False
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,14470,14485,detach,body,chassis,correction,14341.0,14485.0,attach interior,attach,interior,0.104,False,different object,False
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,14600,14626,attach,body,chassis,correct,14485.0,14626.0,attach cabin,attach,cabin,0.184,False,different object,True
+nusar-2021_action_both_9061-b04a_9061_user_id_2021-02-09_135722,16661,16722,attach,arm,arm,correct,15343.0,16731.0,attach arm,attach,arm,0.044,False,noun = this,True
+nusar-2021_action_both_9061-c02a_9061_user_id_2021-02-09_141537,10596,10626,detach,body,chassis,correction,10453.0,10626.0,attempt to attach body,attempt to attach,body,0.173,False,noun = this,False
+nusar-2021_action_both_9061-c02a_9061_user_id_2021-02-09_141537,11115,11164,detach,bumper,chassis,correction,11138.0,11272.0,unscrew chassis,unscrew,chassis,0.166,False,noun = that,False
+nusar-2021_action_both_9061-c02a_9061_user_id_2021-02-09_141537,12163,12236,detach,bumper,body,mistake,12043.0,12252.0,attempt to attach bumper,attempt to attach,bumper,0.349,False,noun = this,False
+nusar-2021_action_both_9061-c02a_9061_user_id_2021-02-09_141537,13285,13317,detach,interior,chassis,correction,13169.0,13317.0,attach cabin,attach,cabin,0.216,False,different object,False
+nusar-2021_action_both_9061-c02a_9061_user_id_2021-02-09_141537,13659,13684,detach,body,chassis,correction,13655.0,13743.0,attach body,attach,body,0.284,False,noun = this,False
+nusar-2021_action_both_9061-c02a_9061_user_id_2021-02-09_141537,13755,13843,attach,body,chassis,correct,13743.0,14087.0,screw chassis,screw,chassis,0.256,False,noun = that,False
+nusar-2021_action_both_9061-c09b_9061_user_id_2021-02-09_143132,6884,6971,attach,water tank,water tank,correct,6458.0,6971.0,attach water tank,attach,water tank,0.17,False,noun = this,True
+nusar-2021_action_both_9062-b02b_9062_user_id_2021-02-09_152026,10177,10659,attach,boom,boom,correct,10177.0,11258.0,attach arm,attach,arm,0.446,False,different object,True
+nusar-2021_action_both_9062-b02b_9062_user_id_2021-02-09_152026,11258,11491,attach,arm,clamp,correct,11258.0,12866.0,attach clamp,attach,clamp,0.145,False,noun = that,True
+nusar-2021_action_both_9062-b02b_9062_user_id_2021-02-09_152026,11491,11792,attach,arm,arm,correct,11258.0,12866.0,attach clamp,attach,clamp,0.187,False,different object,True
+nusar-2021_action_both_9062-b04d_9062_user_id_2021-02-09_152854,7992,8030,detach,cabin,interior,mistake,7947.0,8253.0,attach interior,attach,interior,0.124,False,noun = that,False
+nusar-2021_action_both_9062-b04d_9062_user_id_2021-02-09_152854,8679,8722,attach,push frame,arm connector,correct,8572.0,9003.0,attempt to attach roller arm,attempt to attach,roller arm,0.1,False,different object,False
+nusar-2021_action_both_9062-b04d_9062_user_id_2021-02-09_152854,8730,8764,detach,push frame,arm connector,mistake,8572.0,9003.0,attempt to attach roller arm,attempt to attach,roller arm,0.079,False,different object,False
+nusar-2021_action_both_9062-c07a_9062_user_id_2021-02-09_155212,10530,11033,attach,bumper,body,correct,10530.0,10753.0,attach bumper,attach,bumper,0.443,False,noun = this,True
+nusar-2021_action_both_9062-c07a_9062_user_id_2021-02-09_155212,11033,11224,detach,bumper,body,mistake,10753.0,11322.0,attach body,attach,body,0.336,False,noun = that,False
+nusar-2021_action_both_9062-c07a_9062_user_id_2021-02-09_155212,11224,11322,attach,body,chassis,correct,10753.0,11322.0,attach body,attach,body,0.172,False,noun = this,True
+nusar-2021_action_both_9062-c07a_9062_user_id_2021-02-09_155212,12405,12438,detach,bumper,body,mistake,12385.0,13050.0,attach body,attach,body,0.05,False,noun = that,False
+nusar-2021_action_both_9062-c07a_9062_user_id_2021-02-09_155212,12841,13001,detach,body,chassis,mistake,12385.0,13050.0,attach body,attach,body,0.241,False,noun = this,False
+nusar-2021_action_both_9062-c07a_9062_user_id_2021-02-09_155212,13001,13050,attach,body,chassis,correct,12385.0,13050.0,attach body,attach,body,0.074,False,noun = this,True
+nusar-2021_action_both_9062-c07a_9062_user_id_2021-02-09_155212,15632,15694,attach,arm connector,chassis,correct,14960.0,15863.0,attach arm connector,attach,arm connector,0.069,False,noun = this,True
+nusar-2021_action_both_9063-c02b_9063_user_id_2021-02-17_094025,6388,6450,detach,body,cabin,correction,6388.0,6602.0,attach cabin,attach,cabin,0.29,False,noun = that,False
+nusar-2021_action_both_9063-c02b_9063_user_id_2021-02-17_094025,6602,6835,attach,body,chassis,correct,6602.0,7700.0,screw chassis,screw,chassis,0.212,False,noun = that,False
+nusar-2021_action_both_9063-c13f_9063_user_id_2021-02-17_100446,5821,5880,detach,base,chassis,mistake,5851.0,6517.0,screw cabin,screw,cabin,0.042,False,different object,False
+nusar-2021_action_both_9063-c14a_9063_user_id_2021-02-17_101116,15153,15181,attach,body,boom,correct,14994.0,15784.0,attach body,attach,body,0.035,False,noun = this,True
+nusar-2021_action_both_9063-c14a_9063_user_id_2021-02-17_101116,15229,15256,detach,body,boom,mistake,14994.0,15784.0,attach body,attach,body,0.034,False,noun = this,False
+nusar-2021_action_both_9063-c14a_9063_user_id_2021-02-17_101116,15256,15327,attach,body,base,correct,14994.0,15784.0,attach body,attach,body,0.09,False,noun = this,True
+nusar-2021_action_both_9063-c14a_9063_user_id_2021-02-17_101116,15327,15443,detach,body,base,mistake,14994.0,15784.0,attach body,attach,body,0.147,False,noun = this,False
+nusar-2021_action_both_9063-c14a_9063_user_id_2021-02-17_101116,15443,15779,attach,body,boom,correct,14994.0,15784.0,attach body,attach,body,0.425,False,noun = this,True
+nusar-2021_action_both_9064-a30_9064_user_id_2021-02-22_162122,4992,5105,attach,interior,chassis,correct,4992.0,5382.0,attempt to attach interior,attempt to attach,interior,0.29,False,noun = this,False
+nusar-2021_action_both_9064-a30_9064_user_id_2021-02-22_162122,8009,8020,detach,back seat,chassis,mistake,7897.0,8055.0,attempt to attach nut,attempt to attach,nut,0.07,False,different object,False
+nusar-2021_action_both_9064-a30_9064_user_id_2021-02-22_162122,8020,8055,attach,back seat,chassis,correct,7897.0,8055.0,attempt to attach nut,attempt to attach,nut,0.222,False,different object,False
+nusar-2021_action_both_9064-a30_9064_user_id_2021-02-22_162122,8394,8409,detach,nut,body,mistake,8170.0,8409.0,attach back seat,attach,back seat,0.063,False,different object,False
+nusar-2021_action_both_9064-c02c_9064_user_id_2021-02-22_163357,7917,7976,detach,arm connector,chassis,mistake,7781.0,8606.0,attempt to attach arm,attempt to attach,arm,0.072,False,different object,False
+nusar-2021_action_both_9064-c08a_9064_user_id_2021-02-22_164245,7003,7025,detach,base,chassis,mistake,6850.0,7025.0,attempt to attach base,attempt to attach,base,0.126,False,noun = this,False
+nusar-2021_action_both_9064-c13a_9064_user_id_2021-02-22_170304,7301,7315,detach,body,chassis,correction,7187.0,7315.0,detach strap,detach,strap,0.109,False,different object,True
+nusar-2021_action_both_9064-c13a_9064_user_id_2021-02-22_170304,8391,8439,detach,chassis,chassis,correction,7853.0,8439.0,detach push frame,detach,push frame,0.082,False,different object,True
+nusar-2021_action_both_9064-c13a_9064_user_id_2021-02-22_170304,8439,8477,attach,chassis,chassis,correct,8439.0,10364.0,attach push frame,attach,push frame,0.02,False,different object,True
+nusar-2021_action_both_9064-c13a_9064_user_id_2021-02-22_170304,10947,11002,detach,body,chassis,mistake,10583.0,11284.0,attach body,attach,body,0.078,False,noun = this,False
+nusar-2021_action_both_9064-c13a_9064_user_id_2021-02-22_170304,12536,12600,detach,cabin,chassis,correction,12482.0,12633.0,attach step,attach,step,0.424,False,different object,False
+nusar-2021_action_both_9064-c13a_9064_user_id_2021-02-22_170304,12600,12633,attach,step,chassis,mistake,12482.0,12633.0,attach step,attach,step,0.219,False,noun = this,True
+nusar-2021_action_both_9065-a24_9095_user_id_2021-02-17_121359,7656,7675,attach,spoiler,rear body,correct,7271.0,7675.0,screw body,screw,body,0.047,False,different object,False
+nusar-2021_action_both_9065-b05a_9095_user_id_2021-02-17_122813,6314,6488,attach,boom,boom,correct,6314.0,6733.0,attach arm,attach,arm,0.415,False,different object,True
+nusar-2021_action_both_9065-b05a_9095_user_id_2021-02-17_122813,8497,8632,detach,arm,boom,mistake,7778.0,8684.0,attempt to attach arm,attempt to attach,arm,0.149,False,noun = this,False
+nusar-2021_action_both_9065-b05a_9095_user_id_2021-02-17_122813,13655,13728,attach,turntable base,chassis,correct,13655.0,13808.0,attempt to attach excavator arm,attempt to attach,excavator arm,0.477,False,different object,False
+nusar-2021_action_both_9065-b05a_9095_user_id_2021-02-17_122813,13728,13790,detach,turntable base,chassis,mistake,13655.0,13808.0,attempt to attach excavator arm,attempt to attach,excavator arm,0.405,False,different object,False
+nusar-2021_action_both_9065-b06d_9095_user_id_2021-02-17_123817,8031,8672,attach,mixer,mixer,correct,8021.0,9324.0,attach mixer,attach,mixer,0.492,False,noun = this,True
+nusar-2021_action_both_9065-c09c_9095_user_id_2021-02-17_124439,9498,9700,detach,rear roof,transport cabin,correction,9390.0,10241.0,attach door,attach,door,0.237,False,different object,False
+nusar-2021_action_both_9065-c09c_9095_user_id_2021-02-17_124439,9700,10125,attach,door,transport cabin,correct,9390.0,10241.0,attach door,attach,door,0.499,False,noun = this,True
+nusar-2021_action_both_9065-c09c_9095_user_id_2021-02-17_124439,10125,10230,attach,rear roof,transport cabin,correct,9390.0,10241.0,attach door,attach,door,0.123,False,different object,True
+nusar-2021_action_both_9066-a08_9066_user_id_2021-02-17_151541,5202,5244,detach,base,chassis,mistake,5192.0,5603.0,screw chassis,screw,chassis,0.102,False,noun = that,False
+nusar-2021_action_both_9066-b05b_9066_user_id_2021-02-17_154153,10945,10982,attach,cabin,interior,mistake,10945.0,11049.0,attempt to attach cabin,attempt to attach,cabin,0.356,False,noun = this,False
+nusar-2021_action_both_9066-b05b_9066_user_id_2021-02-17_154153,10982,11033,detach,cabin,interior,correction,10945.0,11049.0,attempt to attach cabin,attempt to attach,cabin,0.49,False,noun = this,False
+nusar-2021_action_both_9066-b05b_9066_user_id_2021-02-17_154153,14109,14573,attach,boom,arm,correct,14109.0,15408.0,attach hook,attach,hook,0.357,False,different object,True
+nusar-2021_action_both_9066-b05b_9066_user_id_2021-02-17_154153,14573,14597,detach,arm,boom,mistake,14109.0,15408.0,attach hook,attach,hook,0.018,False,different object,False
+nusar-2021_action_both_9066-b05b_9066_user_id_2021-02-17_154153,14597,14923,attach,arm,boom,correct,14109.0,15408.0,attach hook,attach,hook,0.251,False,different object,True
+nusar-2021_action_both_9066-b05b_9066_user_id_2021-02-17_154153,14923,15408,attach,hook,arm,correct,14109.0,15408.0,attach hook,attach,hook,0.373,False,noun = this,True
+nusar-2021_action_both_9071-c03e_9071_user_id_2021-02-11_101746,6765,6869,detach,arm connector,chassis,correction,6765.0,7530.0,attach jackhammer arm,attach,jackhammer arm,0.136,False,different object,False
+nusar-2021_action_both_9071-c03e_9071_user_id_2021-02-11_101746,6869,7071,attach,boom,arm connector,correct,6765.0,7530.0,attach jackhammer arm,attach,jackhammer arm,0.264,False,different object,True
+nusar-2021_action_both_9071-c13a_9071_user_id_2021-02-11_090900,15856,15911,detach,body,chassis,correction,15268.0,15911.0,attempt to attach body,attempt to attach,body,0.086,False,noun = this,False
+nusar-2021_action_both_9072-a14_9071_user_id_2021-02-11_104901,10563,10596,detach,cabin,interior,correction,10254.0,10606.0,attempt to attach cabin,attempt to attach,cabin,0.094,False,noun = this,False
+nusar-2021_action_both_9072-a14_9071_user_id_2021-02-11_104901,11937,11962,detach,transport cabin,base,correction,11881.0,11962.0,attempt to attach transport cabin,attempt to attach,transport cabin,0.309,False,noun = this,False
+nusar-2021_action_both_9072-c04d_9072_user_id_2021-02-11_113148,7162,7178,detach,bumper,cabin,correction,7084.0,7178.0,attach bumper,attach,bumper,0.17,False,noun = this,False
+nusar-2021_action_both_9073-a10_9073_user_id_2021-02-25_150711,10069,10085,detach,cabin back,chassis,mistake,9960.0,10094.0,attach roof,attach,roof,0.119,False,different object,False
+nusar-2021_action_both_9073-a10_9073_user_id_2021-02-25_150711,10523,10548,detach,cabin back,chassis,mistake,10284.0,10552.0,screw roof,screw,roof,0.093,False,different object,False
+nusar-2021_action_both_9073-a18_9073_user_id_2021-02-11_140513,5595,5652,attach,chassis,water tank,correct,5520.0,5700.0,attach water tank,attach,water tank,0.317,False,noun = that,True
+nusar-2021_action_both_9073-b06c_9073_user_id_2021-02-11_135342,11311,11345,attach,turntable base,interior,correct,11184.0,11401.0,attempt to attach turntable base,attempt to attach,turntable base,0.157,False,noun = this,False
+nusar-2021_action_both_9073-b06c_9073_user_id_2021-02-11_135342,11355,11394,detach,turntable base,interior,mistake,11184.0,11401.0,attempt to attach turntable base,attempt to attach,turntable base,0.18,False,noun = this,False
+nusar-2021_action_both_9073-b06c_9073_user_id_2021-02-11_135342,11704,11763,detach,bucket,turntable top,correction,11497.0,11799.0,attempt to attach bucket,attempt to attach,bucket,0.195,False,noun = this,False
+nusar-2021_action_both_9073-c04a_9073_user_id_2021-02-11_142611,8534,8569,detach,bumper,cabin,correction,8207.0,8594.0,attempt to attach bumper,attempt to attach,bumper,0.09,False,noun = this,False
+nusar-2021_action_both_9073-c04a_9073_user_id_2021-02-11_142611,12504,12519,detach,cabin,chassis,correction,12179.0,12519.0,attempt to attach cabin,attempt to attach,cabin,0.044,False,noun = this,False
+nusar-2021_action_both_9073-c04a_9073_user_id_2021-02-11_142611,13562,13621,detach,cabin,interior,correction,13587.0,13826.0,unscrew chassis,unscrew,chassis,0.129,False,different object,False
+nusar-2021_action_both_9073-c04a_9073_user_id_2021-02-11_142611,14433,14470,detach,cabin,interior,correction,14453.0,14658.0,unscrew chassis,unscrew,chassis,0.076,False,different object,False
+nusar-2021_action_both_9073-c04a_9073_user_id_2021-02-11_142611,19565,19621,detach,bumper,cabin,mistake,19582.0,19874.0,unscrew chassis,unscrew,chassis,0.126,False,different object,False
+nusar-2021_action_both_9073-c04a_9073_user_id_2021-02-11_142611,21105,21149,detach,bumper,cabin,mistake,20098.0,21310.0,screw chassis,screw,chassis,0.036,False,different object,False
+nusar-2021_action_both_9073-c04a_9073_user_id_2021-02-11_142611,25830,25845,detach,interior,cabin,mistake,25805.0,26039.0,attach interior,attach,interior,0.064,False,noun = this,False
+nusar-2021_action_both_9073-c04a_9073_user_id_2021-02-11_142611,25845,25875,detach,bumper,cabin,mistake,25805.0,26039.0,attach interior,attach,interior,0.128,False,different object,False
+nusar-2021_action_both_9073-c04a_9073_user_id_2021-02-11_142611,26773,26836,detach,cabin,interior,mistake,26487.0,26824.0,attempt to attach cabin,attempt to attach,cabin,0.146,False,noun = this,False
+nusar-2021_action_both_9073-c04a_9073_user_id_2021-02-11_142611,28323,28368,detach,cabin,interior,mistake,27932.0,28375.0,attempt to attach cabin,attempt to attach,cabin,0.102,False,noun = this,False
+nusar-2021_action_both_9074-a14_9074_user_id_2021-02-11_152306,7368,7380,detach,base,chassis,correction,7018.0,7468.0,attach base,attach,base,0.027,False,noun = this,False
+nusar-2021_action_both_9074-a14_9074_user_id_2021-02-11_152306,7658,7693,attach,base,chassis,correct,7468.0,7831.0,attach cabin,attach,cabin,0.096,False,different object,True
+nusar-2021_action_both_9074-c06b_9074_user_id_2021-02-11_160509,8194,8223,detach,sound module,cabin,correction,8084.0,8223.0,attempt to attach sound module,attempt to attach,sound module,0.209,False,noun = this,False
+nusar-2021_action_both_9074-c12e_9074_user_id_2021-02-11_155839,5021,5036,detach,base,chassis,mistake,4720.0,5036.0,attempt to attach base,attempt to attach,base,0.047,False,noun = this,False
+nusar-2021_action_both_9074-c12e_9074_user_id_2021-02-11_155839,6678,6708,detach,cabin,interior,mistake,6592.0,6708.0,attempt to attach cabin,attempt to attach,cabin,0.259,False,noun = this,False
+nusar-2021_action_both_9074-c12e_9074_user_id_2021-02-11_155839,6863,6880,detach,cabin,interior,mistake,6801.0,6880.0,attempt to attach cabin,attempt to attach,cabin,0.215,False,noun = this,False
+nusar-2021_action_both_9075-b01b_9075_user_id_2021-02-12_102823,12717,12785,detach,nut,arm connector,correction,12578.0,12792.0,attempt to attach arm,attempt to attach,arm,0.318,False,different object,False
+nusar-2021_action_both_9075-b01b_9075_user_id_2021-02-12_102823,12912,13113,attach,nut,arm connector,correct,12912.0,13442.0,attach arm,attach,arm,0.379,False,different object,True
+nusar-2021_action_both_9075-b01b_9075_user_id_2021-02-12_102823,13113,13269,attach,arm connector,interior,correct,12912.0,13442.0,attach arm,attach,arm,0.294,False,different object,True
+nusar-2021_action_both_9075-c08b_9075_user_id_2021-02-12_101609,7617,7722,detach,cabin,chassis,correction,7300.0,7715.0,attempt to attach cabin,attempt to attach,cabin,0.232,False,noun = this,False
+nusar-2021_action_both_9075-c08b_9075_user_id_2021-02-12_101609,9833,9890,attach,bumper,cabin,correct,9762.0,11180.0,attempt to attach bumper,attempt to attach,bumper,0.04,False,noun = this,False
+nusar-2021_action_both_9075-c08b_9075_user_id_2021-02-12_101609,10741,10828,detach,bumper,cabin,mistake,9762.0,11180.0,attempt to attach bumper,attempt to attach,bumper,0.061,False,noun = this,False
+nusar-2021_action_both_9075-c10c_9075_user_id_2021-02-12_100519,9480,9502,detach,cabin,interior,mistake,9432.0,9502.0,detach cabin,detach,cabin,0.314,False,noun = this,True
+nusar-2021_action_both_9075-c10c_9075_user_id_2021-02-12_100519,10359,10509,attach,interior,chassis,correct,9953.0,10509.0,attach cabin,attach,cabin,0.27,False,different object,True
+nusar-2021_action_both_9076-a13_9076_user_id_2021-02-12_104816,15750,15813,detach,cabin,interior,mistake,15785.0,16165.0,screw chassis,screw,chassis,0.067,False,different object,False
+nusar-2021_action_both_9081-b04d_9081_user_id_2021-02-12_160020,4676,4693,detach,interior,chassis,correction,4433.0,4693.0,detach roller arm,detach,roller arm,0.065,False,different object,True
+nusar-2021_action_both_9082-a10_9082_user_id_2021-02-16_134840,12766,12811,detach,door,chassis,mistake,12681.0,12811.0,detach cabin back,detach,cabin back,0.346,False,different object,True
+nusar-2021_action_both_9082-c08c_9082_user_id_2021-02-16_094651,4695,4701,detach,bumper,cabin,mistake,4357.0,4701.0,attach interior,attach,interior,0.017,False,different object,False
+nusar-2021_action_both_9082-c09b_9082_user_id_2021-02-16_134010,3771,3845,attach,water tank,water tank,correct,3088.0,3845.0,attach water tank,attach,water tank,0.098,False,noun = this,True
+nusar-2021_action_both_9083-c03a_9083_user_id_2021-02-16_114344,8041,8058,detach,excavator arm,arm connector,correction,7965.0,8058.0,attempt to attach excavator arm,attempt to attach,excavator arm,0.183,False,noun = this,False
+nusar-2021_action_both_9083-c08c_9083_user_id_2021-02-16_110837,11645,11731,detach,base,chassis,mistake,10405.0,12025.0,attach transport cabin,attach,transport cabin,0.053,False,different object,False
+nusar-2021_action_both_9083-c08c_9083_user_id_2021-02-16_110837,11985,12025,attach,base,chassis,correct,10405.0,12025.0,attach transport cabin,attach,transport cabin,0.025,False,different object,True
+nusar-2021_action_both_9084-c09b_9084_user_id_2021-02-25_140624,5420,5505,detach,base,chassis,correction,5420.0,5618.0,attach cabin,attach,cabin,0.429,False,different object,False
+nusar-2021_action_both_9084-c09b_9084_user_id_2021-02-25_140624,5505,5595,attach,interior,chassis,correct,5420.0,5618.0,attach cabin,attach,cabin,0.455,False,different object,True
+nusar-2021_action_both_9084-c09b_9084_user_id_2021-02-25_140624,5595,5618,attach,base,chassis,correct,5420.0,5618.0,attach cabin,attach,cabin,0.116,False,different object,True
+nusar-2021_action_both_9086-c09b_9086_user_id_2021-02-16_155556,7500,7661,detach,bumper,chassis,correction,7083.0,7661.0,attempt to attach bumper,attempt to attach,bumper,0.279,False,noun = this,False
+nusar-2021_action_both_9086-c13a_9086_user_id_2021-02-16_152408,11341,11370,attach,cabin,chassis,mistake,11341.0,11559.0,attempt to attach cabin,attempt to attach,cabin,0.133,False,noun = this,False
+nusar-2021_action_both_9086-c13a_9086_user_id_2021-02-16_152408,11788,11850,attach,cabin,chassis,mistake,11788.0,11922.0,attempt to attach cabin,attempt to attach,cabin,0.463,False,noun = this,False

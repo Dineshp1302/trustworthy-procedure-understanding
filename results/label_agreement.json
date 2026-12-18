@@ -1,0 +1,22 @@
+{
+  "coarse_assembly_recordings": 251,
+  "coarse_segments": 3714,
+  "coarse_action_classes": 170,
+  "coarse_issues": {},
+  "mistake_recordings": 328,
+  "recordings_with_both": 250,
+  "mistake_only_recordings_by_official_split": {
+    "train": 0,
+    "val": 0,
+    "test": 78
+  },
+  "mistake_segments_compared": 2878,
+  "exact_boundary_match_frac": 0.822,
+  "matched_iou_ge_0.5_frac": 0.892,
+  "verb_agreement_frac (matched)": 0.942,
+  "object_agreement (matched)": {
+    "noun = this": 2207,
+    "different object": 334,
+    "noun = that": 25
+  }
+}
