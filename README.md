@@ -1,0 +1,104 @@
+# proctrust: trustworthy procedural understanding from noisy hand tracking
+
+Can a model watch someone carry out a multi-step procedure, through noisy 3D
+hand tracking alone, and tell which step they are on, flag real mistakes, and
+say when it is not confident enough to be trusted?
+
+This project studies that question on **Assembly101** (people assembling and
+disassembling take-apart toys, with 3D hand poses and annotated mistakes) as a
+procedural proxy for lab work: ordered steps, hand-object interaction, noisy
+perception, and real human mistakes and corrections.
+
+## Status
+
+| Day | Goal | Status |
+|---|---|---|
+| 0 | Repo, environment, data access | Done |
+| 1 | Load, clean and explore mistake annotations | Done |
+| 2 | Hand-pose features + loader | Next |
+| 3 | Held-out-toy splits, baseline segmentation | |
+| 4-7 | Temporal model, order-aware decoding | |
+| 8-9 | Real vs. cleaned pose noise, robustness curves | |
+| 10 | Calibration and abstention | |
+| 11 | Mistake detection by type | |
+| 12-13 | Demo and write-up | |
+
+## Setup
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e .
+```
+
+## Data
+
+| Data | Source | Used for |
+|---|---|---|
+| Mistake labels (328 assembly sequences) | `git clone https://github.com/assembly-101/assembly101-mistake-detection external/assembly101-mistake-detection` | Mistake detection, step sequences |
+| Coarse action labels + official splits | Google Drive folder linked from [assembly101-annotations](https://github.com/assembly-101/assembly101-annotations) | Step segmentation |
+| 3D hand poses (`AssemblyPoses.zip`, cleaned) | Assembly101 on Hugging Face (linked from [download-scripts](https://github.com/assembly-101/assembly101-download-scripts)) | Model input |
+| Older raw poses (`poses@60fps`) | Same | Real-noise comparison |
+
+Video is not needed. Annotation frame numbers are at 30fps.
+
+## Reproduce Day 1
+
+```bash
+python scripts/explore_mistakes.py \
+    --annot-dir external/assembly101-mistake-detection/annots --out results
+pytest -q
+```
+
+Outputs: `results/mistakes_summary.json`, `results/data_quality_issues.csv`,
+`results/toy_split.csv`, `results/figures/mistakes_overview.png`.
+
+## Day 1 findings
+
+![overview](results/figures/mistakes_overview.png)
+
+- **Scale.** 328 recordings, 3,964 coarse segments, 48 participants, 101 toys,
+  357 distinct actions over 65 objects. Sequences have 3 to 55 segments
+  (median 10).
+- **Mistakes are common.** 707 segments (18%) are mistakes and 330 are
+  corrections; 58% of recordings contain at least one mistake.
+- **Most mistakes are unnecessary actions**, not ordering errors: 377
+  unnecessary, 163 wrong order, 108 wrong position, 59 consequential
+  (caused by an earlier ordering mistake).
+- **Timing is a signal.** Median duration is 14.2 s for correct segments,
+  4.9 s for mistakes and 2.0 s for corrections.
+- **Mistake types happen at different times.** Wrong-order and wrong-position
+  mistakes cluster early in a recording; unnecessary actions peak mid-way.
+- **The labels are noisy.** 29 data-quality issues, all logged in
+  `results/data_quality_issues.csv` rather than silently fixed: 17
+  non-standard remarks (typos and phrasing variants), 7 file names with two
+  different participant IDs, 3 overlapping segments, 1 wrong verb on a
+  correction (inferred as `detach`), 1 zero-length segment.
+- **Generalization is hard by construction.** Each toy has only 1 to 7
+  recordings, so held-out-toy evaluation (whole toys unseen in training,
+  the stand-in for a new protocol) is a demanding test.
+
+## Design choices
+
+- **Never silently fix data.** Cleaning returns an issues table alongside
+  the data, and tests pin each rule.
+- **Split by toy, not by recording**, so evaluation measures generalization
+  to unseen procedures.
+- **Assumption to verify:** mistake timestamps use the 30fps frame convention
+  of the coarse labels. Check against `coarse_labels` once downloaded.
+
+## Repository layout
+
+```
+src/proctrust/data/mistakes.py   loading, cleaning, issue logging, toy split
+scripts/explore_mistakes.py      Day 1 statistics and figures
+tests/                           unit tests + real-data test (skips if absent)
+results/                         generated outputs
+docs/PLAN.md                     day-by-day plan
+```
+
+## Attribution
+
+Assembly101 (Sener et al., CVPR 2022) and its mistake annotations (Ding et al.,
+"Every Mistake Counts in Assembly", 2023) are licensed CC BY-NC 4.0. This is a
+non-commercial research project.

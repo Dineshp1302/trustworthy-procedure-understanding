@@ -1,0 +1,30 @@
+seq,row,issue,action
+nusar-2021_action_both_9065-a17_9095_user_id_2021-02-17_114124,-1,two different participant IDs in file name,kept first ID as actor
+nusar-2021_action_both_9065-a24_9095_user_id_2021-02-17_121359,-1,two different participant IDs in file name,kept first ID as actor
+nusar-2021_action_both_9065-a28_9095_user_id_2021-02-17_122244,-1,two different participant IDs in file name,kept first ID as actor
+nusar-2021_action_both_9065-b05a_9095_user_id_2021-02-17_122813,-1,two different participant IDs in file name,kept first ID as actor
+nusar-2021_action_both_9065-b06d_9095_user_id_2021-02-17_123817,-1,two different participant IDs in file name,kept first ID as actor
+nusar-2021_action_both_9065-c09c_9095_user_id_2021-02-17_124439,-1,two different participant IDs in file name,kept first ID as actor
+nusar-2021_action_both_9072-a14_9071_user_id_2021-02-11_104901,-1,two different participant IDs in file name,kept first ID as actor
+nusar-2021_action_both_9033-c02a_9033_user_id_2021-02-04_140532,5,unknown verb 'interior' on correction,inferred 'detach'
+nusar-2021_action_both_9023-b05d_9023_user_id_2021-02-03_134815,3,non-standard remark 'previous is a mistake',mapped to 'consequential'
+nusar-2021_action_both_9023-b05d_9023_user_id_2021-02-03_134815,5,non-standard remark 'previous is a mistake',mapped to 'consequential'
+nusar-2021_action_both_9032-b04a_9032_user_id_2021-02-04_113248,7,non-standard remark 'previous one is mistake',mapped to 'consequential'
+nusar-2021_action_both_9033-c02a_9033_user_id_2021-02-04_140532,4,non-standard remark 'previous one is mistake',mapped to 'consequential'
+nusar-2021_action_both_9034-a31_9034_user_id_2021-02-04_152413,21,non-standard remark 'worng order',mapped to 'wrong_order'
+nusar-2021_action_both_9043-a24_9043_user_id_2021-02-05_133010,7,non-standard remark 'previous one is mistake',mapped to 'consequential'
+nusar-2021_action_both_9045-a23_9045_user_id_2021-02-05_165228,20,non-standard remark 'previous is a mistake',mapped to 'consequential'
+nusar-2021_action_both_9045-a23_9045_user_id_2021-02-05_165228,22,non-standard remark 'previous is a mistake',mapped to 'consequential'
+nusar-2021_action_both_9046-a27_9046_user_id_2021-02-22_104709,6,"non-standard remark ""shouln't have happened""",mapped to 'unnecessary'
+nusar-2021_action_both_9053-c09a_9053_user_id_2021-02-08_134120,4,non-standard remark 'previous one was mistake',mapped to 'consequential'
+nusar-2021_action_both_9053-c12e_9053_user_id_2021-02-08_142744,8,non-standard remark 'previous one is mistake',mapped to 'consequential'
+nusar-2021_action_both_9055-a07_9055_user_id_2021-02-24_102820,1,non-standard remark 'previous one was mistake',mapped to 'consequential'
+nusar-2021_action_both_9061-c02a_9061_user_id_2021-02-09_141537,17,non-standard remark 'previous one is mistake',mapped to 'consequential'
+nusar-2021_action_both_9064-c02c_9064_user_id_2021-02-22_163357,1,non-standard remark 'previous one is mistake',mapped to 'consequential'
+nusar-2021_action_both_9082-a31_9082_user_id_2021-02-16_132731,4,non-standard remark 'previous one is mistake',mapped to 'consequential'
+nusar-2021_action_both_9082-a31_9082_user_id_2021-02-16_132731,5,non-standard remark 'previous one is mistake',mapped to 'consequential'
+nusar-2021_action_both_9082-a31_9082_user_id_2021-02-16_132731,11,non-standard remark 'previous one is mistake',mapped to 'consequential'
+nusar-2021_action_both_9045-c03e_9045_user_id_2021-02-19_122426,4,non-positive duration,"kept, flagged"
+nusar-2021_action_both_9061-a01_9061_user_id_2021-02-09_134524,5,overlaps next segment,"kept, flagged"
+nusar-2021_action_both_9064-c02c_9064_user_id_2021-02-22_163357,2,overlaps next segment,"kept, flagged"
+nusar-2021_action_both_9064-c02c_9064_user_id_2021-02-22_163357,9,overlaps next segment,"kept, flagged"

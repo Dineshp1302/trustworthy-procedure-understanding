@@ -1,0 +1,57 @@
+{
+  "sequences": 328,
+  "segments": 3964,
+  "actors": 48,
+  "toys": 101,
+  "distinct_actions": 357,
+  "objects": 65,
+  "labels": {
+    "correct": 2927,
+    "mistake": 707,
+    "correction": 330
+  },
+  "mistake_types": {
+    "unnecessary": 377,
+    "wrong_order": 163,
+    "wrong_position": 108,
+    "consequential": 59
+  },
+  "segments_per_seq": {
+    "count": 328.0,
+    "mean": 12.1,
+    "std": 7.6,
+    "min": 3.0,
+    "25%": 7.0,
+    "50%": 10.0,
+    "75%": 14.0,
+    "max": 55.0
+  },
+  "seq_with_mistake_frac": 0.579,
+  "median_dur_s_by_label": {
+    "correct": 14.2,
+    "correction": 2.0,
+    "mistake": 4.9
+  },
+  "recordings_per_toy": {
+    "count": 101.0,
+    "mean": 3.2,
+    "std": 1.2,
+    "min": 1.0,
+    "25%": 2.0,
+    "50%": 3.0,
+    "75%": 4.0,
+    "max": 7.0
+  },
+  "split_sequences": {
+    "train": 225,
+    "test": 61,
+    "val": 42
+  },
+  "data_issues": {
+    "non-standard remark": 17,
+    "two different participant IDs in file name": 7,
+    "overlaps next segment": 3,
+    "unknown verb": 1,
+    "non-positive duration": 1
+  }
+}

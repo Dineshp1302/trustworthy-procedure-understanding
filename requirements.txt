@@ -1,0 +1,11 @@
+numpy
+pandas>=2.0
+matplotlib>=3.9
+scipy
+scikit-learn
+torch
+pyyaml
+tqdm
+streamlit
+pytest
+huggingface_hub
