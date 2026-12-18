@@ -97,6 +97,30 @@ results/                         generated outputs
 docs/PLAN.md                     day-by-day plan
 ```
 
+## Citation
+
+This project uses the Assembly101 dataset and its mistake-detection annotations.
+If you use this work, please cite the original authors:
+
+```bibtex
+@article{sener2022assembly101,
+    title = {Assembly101: A Large-Scale Multi-View Video Dataset for Understanding Procedural Activities},
+    author = {F. Sener and D. Chatterjee and D. Shelepov and K. He and D. Singhania and R. Wang and A. Yao},
+    journal = {CVPR 2022},
+}
+
+@article{ding2023every,
+    title = {Every Mistake Counts in Assembly},
+    author = {Ding, Guodong and Sener, Fadime and Ma, Shugao and Yao, Angela},
+    journal = {arXiv preprint arXiv:2307.16453},
+    year = {2023}
+}
+```
+
+Assembly101 and its annotations are licensed under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+This is a non-commercial research project and is not affiliated with or
+endorsed by the dataset authors.
 ## Attribution
 
 Assembly101 (Sener et al., CVPR 2022) and its mistake annotations (Ding et al.,
