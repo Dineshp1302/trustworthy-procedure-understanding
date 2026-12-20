@@ -33,3 +33,7 @@
 - Explorer GPU driver is 570 (CUDA <= 12.8). Default PyPI PyTorch (CUDA 13.2)
   cannot use it ("driver too old"); installed torch 2.11.0+cu128 instead.
   H200s start fastest; limit is 2 GPU jobs per user on gpu-short.
+- BiGRU (verb, H200, 20 epochs, ~5 s/epoch): test acc 70.2, edit 46.8,
+  F1@10 38.7, F1@25 35.4, F1@50 24.3 (val similar: generalizes to unseen toys).
+  Temporal context turns pose from useless (MLP = majority) into informative.
+  Remaining issue: over-segmentation (edit 47) and loose boundaries (F1@50 24).
