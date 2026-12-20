@@ -15,8 +15,8 @@ perception, and real human mistakes and corrections.
 |---|---|---|
 | 0 | Repo, environment, data access | Done |
 | 1 | Load, clean and explore mistake annotations | Done |
-| 2 | Hand-pose features + loader | Next |
-| 3 | Held-out-toy splits, baseline segmentation | |
+| 2 | Hand-pose features + loader | Done |
+| 3 | Held-out-toy splits, baseline segmentation | Next |
 | 4-7 | Temporal model, order-aware decoding | |
 | 8-9 | Real vs. cleaned pose noise, robustness curves | |
 | 10 | Calibration and abstention | |
