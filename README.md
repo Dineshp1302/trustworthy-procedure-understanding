@@ -121,8 +121,53 @@ Assembly101 and its annotations are licensed under
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 This is a non-commercial research project and is not affiliated with or
 endorsed by the dataset authors.
-## Attribution
 
-Assembly101 (Sener et al., CVPR 2022) and its mistake annotations (Ding et al.,
-"Every Mistake Counts in Assembly", 2023) are licensed CC BY-NC 4.0. This is a
-non-commercial research project.
+## Data, license and citation
+
+This project uses the **Assembly101** dataset (coarse action labels and 3D hand
+poses) and its **mistake-detection annotations**. The data is not included in
+this repository; download it from the original sources listed under Data.
+
+**License.** Assembly101 and its annotations are licensed by their authors under
+the [Creative Commons Attribution-NonCommercial 4.0 International License
+(CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/):
+
+- *Attribution*: appropriate credit must be given, with a link to the license and
+  an indication of any changes made, in a way that does not suggest the
+  licensor endorses the user or the use.
+- *NonCommercial*: the material may not be used for commercial purposes.
+
+This is a non-commercial, personal research project. It is not affiliated with
+or endorsed by the Assembly101 authors.
+
+**Changes made to the original data.** The raw files are used as downloaded.
+This code derives the following from them (nothing derived is redistributed):
+
+- Cleaned mistake labels: free-text remarks with typos mapped to fixed mistake
+  types, one unknown verb on a correction row inferred as `detach`, and
+  timing problems flagged (every change is logged in
+  `results/data_quality_issues.csv`).
+- Toy-level train/val/test splits for held-out-toy evaluation.
+- Alignment between coarse and mistake labels, and summary statistics.
+- 3D hand poses resampled from 60fps to the 30fps label timeline, with
+  tracking-confidence summaries; features computed from the poses.
+
+**Citation.** If you use this work, please cite the original authors:
+
+```bibtex
+@article{sener2022assembly101,
+    title = {Assembly101: A Large-Scale Multi-View Video Dataset for Understanding Procedural Activities},
+    author = {F. Sener and D. Chatterjee and D. Shelepov and K. He and D. Singhania and R. Wang and A. Yao},
+    journal = {CVPR 2022},
+}
+
+@article{ding2023every,
+    title = {Every Mistake Counts in Assembly},
+    author = {Ding, Guodong and Sener, Fadime and Ma, Shugao and Yao, Angela},
+    journal = {arXiv preprint arXiv:2307.16453},
+    year = {2023}
+}
+```
+
+The code in this repository is the author's own; the dataset terms above apply
+to the data and anything derived from it.
