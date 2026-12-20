@@ -37,3 +37,9 @@
   F1@10 38.7, F1@25 35.4, F1@50 24.3 (val similar: generalizes to unseen toys).
   Temporal context turns pose from useless (MLP = majority) into informative.
   Remaining issue: over-segmentation (edit 47) and loose boundaries (F1@50 24).
+- BiGRU on actions (verb+object, 186 classes, 20 epochs): test acc 25.0, edit 20.4,
+  F1@25 16.2 vs majority acc 12.3. Unseen actions only 3.7% of test time, so the
+  gap to verbs (acc 70.2) is mostly that hand motion shows HOW something is
+  manipulated, not WHICH object: object identity needs object information
+  (e.g. detected object positions), as in the Transfyr setup. Best epoch 18/20,
+  still improving -> rerun with 60 epochs.
