@@ -1,0 +1,2 @@
+seq,duration_s,frames,threshold,hand0_mean_conf,hand0_low_frac,hand0_dropouts,hand0_longest_dropout_s,hand1_mean_conf,hand1_low_frac,hand1_dropouts,hand1_longest_dropout_s,both_low_frac,hand0_wrist_step_mm_good,hand0_wrist_step_mm_poor,hand1_wrist_step_mm_good,hand1_wrist_step_mm_poor
+nusar-2021_action_both_9011-b06b_9011_user_id_2021-02-01_154253,237.4,14242,0.5,0.96,0.005,2,0.8,0.97,0.003,2,0.57,0.002,2.04,50.16,2.85,67.6
