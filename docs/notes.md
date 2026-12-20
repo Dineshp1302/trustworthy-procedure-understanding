@@ -43,3 +43,6 @@
   manipulated, not WHICH object: object identity needs object information
   (e.g. detected object positions), as in the Transfyr setup. Best epoch 18/20,
   still improving -> rerun with 60 epochs.
+- Action BiGRU with 60 epochs: best epoch still 18 (test acc 25.0). Train loss
+  fell 3.1 -> 0.36 while val acc dropped 26.7 -> 24.4: overfitting, not
+  under-training. ~25% is the hands-only ceiling for this model on 186 actions.
