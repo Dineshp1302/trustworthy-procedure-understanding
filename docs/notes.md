@@ -11,3 +11,15 @@
 - Pose tracking (9011-b06b): confidence < 0.5 only 0.3-0.5% of the time,
   but in those frames the wrist "moves" 50-68 mm/frame vs 2-3 mm normally
   (physically impossible), so low-confidence frames must be masked.
+
+## Dataset build (Day 3)
+- 324 recordings, 39.2 hours; 223 train / 41 val / 60 test (by toy).
+  247 have step labels; all have mistake labels. 1.8 GB as .npz (from 22 GB JSON).
+- Hands tracked 97.3% of frames; 0.5% filled by interpolation (gaps <= 0.5 s);
+  2.2% still unknown after filling.
+- 8 recordings have truncated pose files: labels continue 31 s to 9.7 min past
+  the end of the poses (e.g. 9054-c01a: 32 s of poses, labels run 8 min longer).
+  Rule: usable only if labels end <= 3 s after the poses. Excluded 8 (2.5%):
+  9014-c01b, 9015-c10c, 9024-c04c, 9024-c13b, 9026-b04b, 9054-c01a,
+  9061-c13d, 9074-a03. Kept 9024-c12c (1.9 s over, rounding).
+  To check later: are these complete in the cleaned AssemblyPoses.zip?
