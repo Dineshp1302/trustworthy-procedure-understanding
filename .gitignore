@@ -4,3 +4,5 @@ __pycache__/
 /data/
 /external/
 .pytest_cache/
+/runs/
+/logs/

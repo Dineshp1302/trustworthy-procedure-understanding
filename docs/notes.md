@@ -23,3 +23,13 @@
   9014-c01b, 9015-c10c, 9024-c04c, 9024-c13b, 9026-b04b, 9054-c01a,
   9061-c13d, 9074-a03. Kept 9024-c12c (1.9 s over, rounding).
   To check later: are these complete in the cleaned AssemblyPoses.zip?
+
+## Baselines and compute (Day 3)
+- Frame-by-frame MLP (verb, 11 classes, held-out toys): test acc 45.1, edit 22.7,
+  F1@25 8.1 vs majority baseline acc 45.0, edit 15.9, F1@25 9.1. A single pose
+  frame barely beats guessing; predictions flicker between verbs.
+- BiGRU on CPU: 45 min/epoch (sequential model + PyTorch using all 28 node cores
+  while the job had 4). Fixed thread count; moved training to GPU via sbatch.
+- Explorer GPU driver is 570 (CUDA <= 12.8). Default PyPI PyTorch (CUDA 13.2)
+  cannot use it ("driver too old"); installed torch 2.11.0+cu128 instead.
+  H200s start fastest; limit is 2 GPU jobs per user on gpu-short.
