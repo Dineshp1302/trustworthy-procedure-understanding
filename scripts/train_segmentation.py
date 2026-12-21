@@ -7,12 +7,14 @@ poses (excludes the 8 recordings with truncated pose files).
 Usage:
     python scripts/train_segmentation.py --model gru --target verb
     python scripts/train_segmentation.py --model mlp --target action
+    python scripts/train_segmentation.py --model mstcn --target verb --epochs 50 --lr 5e-4
 """
 from __future__ import annotations
 
 import argparse
 import copy
 import json
+import os
 import time
 from pathlib import Path
 
@@ -24,7 +26,7 @@ from torch import nn
 from proctrust.data.coarse import load_actions
 from proctrust.features import pose_features
 from proctrust.metrics import IGNORE, evaluate
-from proctrust.models import MODELS
+from proctrust.models import MODELS, smoothing_loss
 
 
 def load_split(index: pd.DataFrame, data_dir: Path, stride: int, to_target: dict):
@@ -71,13 +73,22 @@ def main() -> None:
     p.add_argument("--epochs", type=int, default=30)
     p.add_argument("--batch", type=int, default=8)
     p.add_argument("--lr", type=float, default=1e-3)
-    p.add_argument("--hidden", type=int, default=128)
+    p.add_argument("--hidden", type=int, default=None,
+                   help="hidden size (default: 128 for gru/mlp, 64 for mstcn)")
+    p.add_argument("--smooth", type=float, default=None,
+                   help="weight of the smoothing loss (default: 0.15 for mstcn, 0 otherwise)")
+    p.add_argument("--stages", type=int, default=4, help="mstcn only")
+    p.add_argument("--layers", type=int, default=10, help="mstcn only")
     p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--tag", default="", help="suffix for result file names, e.g. s1")
     p.add_argument("--max-past-end", type=int, default=90)
     p.add_argument("--out", default="results")
     p.add_argument("--runs", default="runs")
     args = p.parse_args()
 
+    # Use only the CPUs this job was given (Slurm), not every core on the node.
+    n_cpu = int(os.environ.get("SLURM_CPUS_PER_TASK", 0)) or os.cpu_count() or 1
+    torch.set_num_threads(n_cpu)
     torch.manual_seed(args.seed)
     rng = np.random.default_rng(args.seed)
     device = "cuda" if torch.cuda.is_available() else "cpu"
@@ -123,7 +134,14 @@ def main() -> None:
     for split in data:
         data[split] = [(s, (x - mu) / sd, y) for s, x, y in data[split]]
 
-    model = MODELS[args.model](allx.shape[1], len(classes), hidden=args.hidden).to(device)
+    if args.smooth is None:
+        args.smooth = 0.15 if args.model == "mstcn" else 0.0
+    kw = {} if args.hidden is None else {"hidden": args.hidden}
+    if args.model == "mstcn":
+        kw.update(stages=args.stages, layers=args.layers)
+    model = MODELS[args.model](allx.shape[1], len(classes), **kw).to(device)
+    print(f"model {args.model}: {sum(p.numel() for p in model.parameters()):,} parameters,",
+          f"smoothing weight {args.smooth}")
     opt = torch.optim.Adam(model.parameters(), lr=args.lr)
     loss_fn = nn.CrossEntropyLoss(ignore_index=IGNORE)
 
@@ -134,8 +152,14 @@ def main() -> None:
         losses = []
         for x, y, lengths in batches(data["train"], args.batch, True, rng):
             x, y = x.to(device), y.to(device)
-            logits = model(x, lengths)
-            loss = loss_fn(logits.reshape(-1, logits.shape[-1]), y.reshape(-1))
+            # MS-TCN: supervise every stage; other models have a single output.
+            outs = (model.forward_stages(x, lengths) if hasattr(model, "forward_stages")
+                    else [model(x, lengths)])
+            loss = 0.0
+            for logits in outs:
+                loss = loss + loss_fn(logits.reshape(-1, logits.shape[-1]), y.reshape(-1))
+                if args.smooth > 0:
+                    loss = loss + args.smooth * smoothing_loss(logits, lengths)
             opt.zero_grad()
             loss.backward()
             nn.utils.clip_grad_norm_(model.parameters(), 1.0)
@@ -158,7 +182,7 @@ def main() -> None:
                          minlength=len(classes))
     majority = evaluate([(np.full_like(y, counts.argmax()), y) for _, _, y in data["test"]])
 
-    name = f"seg_{args.target}_{args.model}"
+    name = f"seg_{args.target}_{args.model}" + (f"_{args.tag}" if args.tag else "")
     result = {"config": vars(args), "device": device, "classes": len(classes),
               "recordings": {k: len(v) for k, v in data.items()},
               "unseen_class_frames_pct": unseen, "best_epoch": best_epoch,

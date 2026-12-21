@@ -46,3 +46,11 @@
 - Action BiGRU with 60 epochs: best epoch still 18 (test acc 25.0). Train loss
   fell 3.1 -> 0.36 while val acc dropped 26.7 -> 24.4: overfitting, not
   under-training. ~25% is the hands-only ceiling for this model on 186 actions.
+
+## Day 4: MS-TCN and smoothing loss (verb, test = unseen toys, single seed)
+- BiGRU: acc 70.2, edit 46.8, F1@25 35.4, F1@50 24.3
+- BiGRU + smoothing loss (0.15): acc 72.6, edit 48.3, F1@25 41.3, F1@50 29.6
+- MS-TCN (4x10) + smoothing: acc 67.3, edit 48.6, F1@25 39.3, F1@50 26.1
+- Ablation: the smoothing loss explains the gain; MS-TCN does not beat the GRU
+  on 140-d hand-pose input. Edit ~48 for all: local smoothing is not enough,
+  motivating order-aware decoding. Single seeds -> repeat with 3 seeds.
