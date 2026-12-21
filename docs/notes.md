@@ -68,3 +68,16 @@
 - Stronger decoding lowers edit (e.g. 52.6 -> 38.2 at strength 8): it removes
   spurious fragments but then merges away real short steps. Remaining edit
   errors are wrong/missed steps, not flicker -> need richer input (objects).
+
+## Days 8-9: robustness (test, 3 seeds, decoded)
+- Occlusion (each hand hidden in 0.1-2 s bursts), gap fill on:
+  acc 71.9 / 70.6 / 68.3 / 65.6 / 56.9 / 34.8 and F1@25 45.5 / 46.0 / 44.0 /
+  42.8 / 37.5 / 26.8 at 0 / 5 / 10 / 20 / 30 / 50% hidden. Graceful to ~20%.
+- Gap filling (<= 0.5 s) beats no filling at every level, same corruption:
+  +0.1-1.3 F1@25, +0.4-2.4 acc, larger with heavier occlusion. Small but free.
+- Jitter: F1@25 45.8 / 44.9 / 38.4 / 23.0 at 5 / 10 / 20 / 40 mm.
+  Tracker error should stay below ~1 cm (finger joints are 2-4 cm apart).
+- Real data: per-recording accuracy vs tracked fraction, Spearman rho = 0.49
+  (48 recordings). Worse real tracking -> worse results (could be partly toy
+  difficulty).
+- Operating envelope: trust when < ~20% hand frames missing and error < ~1 cm.
