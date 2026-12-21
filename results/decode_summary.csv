@@ -1,0 +1,7 @@
+name,lam,when,acc,edit,F1@10,F1@25,F1@50
+seg_verb_gru_s1,0.25,argmax,72.38,49.43,44.71,41.77,30.11
+seg_verb_gru_s1,0.25,decoded,72.6,50.78,49.33,46.22,33.63
+seg_verb_gru_s2,0.25,argmax,71.04,47.91,40.66,36.01,24.85
+seg_verb_gru_s2,0.25,decoded,71.05,46.35,45.02,41.3,27.37
+seg_verb_gru_s3,0.5,argmax,71.76,52.32,44.63,41.6,30.21
+seg_verb_gru_s3,0.5,decoded,71.99,54.35,52.05,48.88,36.77

@@ -59,3 +59,12 @@
   F1@25 38.6±0.2, F1@50 25.7±1.3. Tied on F1/val; GRU more accurate on test
   but more seed-sensitive (F1@25 36.0-41.8). Single-seed 41.3 was optimistic.
   Decision: BiGRU + smoothing is the main model; always report 3-seed mean±std.
+
+## Days 6-7: order-aware decoding (learned transitions + durations, Viterbi)
+- Strength tuned on val per seed (chose 0.25, 0.25, 0.5). Test, 3 seeds:
+  F1@25 39.8±3.3 -> 45.5±3.8, F1@50 28.4±3.1 -> 32.6±4.8, F1@10 +5.5,
+  acc unchanged (71.9), edit unchanged (50.5).
+- Paired per seed, F1@25 improved +4.4, +5.3, +7.3: consistent gain.
+- Stronger decoding lowers edit (e.g. 52.6 -> 38.2 at strength 8): it removes
+  spurious fragments but then merges away real short steps. Remaining edit
+  errors are wrong/missed steps, not flicker -> need richer input (objects).
