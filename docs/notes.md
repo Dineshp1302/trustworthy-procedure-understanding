@@ -54,3 +54,8 @@
 - Ablation: the smoothing loss explains the gain; MS-TCN does not beat the GRU
   on 140-d hand-pose input. Edit ~48 for all: local smoothing is not enough,
   motivating order-aware decoding. Single seeds -> repeat with 3 seeds.
+- 3 seeds (test, mean ± std): BiGRU+smooth acc 71.7±0.7, edit 49.9±2.2,
+  F1@25 39.8±3.3, F1@50 28.4±3.1 | MS-TCN+smooth acc 69.0±1.1, edit 46.9±1.1,
+  F1@25 38.6±0.2, F1@50 25.7±1.3. Tied on F1/val; GRU more accurate on test
+  but more seed-sensitive (F1@25 36.0-41.8). Single-seed 41.3 was optimistic.
+  Decision: BiGRU + smoothing is the main model; always report 3-seed mean±std.

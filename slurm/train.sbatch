@@ -21,4 +21,6 @@ nvidia-smi --query-gpu=name,driver_version,memory.total --format=csv || echo "no
 python -c "import torch; print('torch', torch.__version__, 'cuda', torch.version.cuda, 'gpu ok:', torch.cuda.is_available())"
 
 python -u scripts/train_segmentation.py --model "$MODEL" --target "$TARGET" "$@"
-echo "Finished at $(date)"
+status=$?
+echo "Finished at $(date) (exit code $status)"
+exit $status
