@@ -110,3 +110,9 @@
   place" needs object identity + protocol knowledge (object positions from CV).
 - Classifier is deterministic (std 0 across seeds); per-type recalls rest on
   few test examples (wrong position, consequential) -> treat as rough.
+- Demo example 9036-c13b: acc 94.9% but answers only 35% of frames; tracking
+  drops out repeatedly (200-350 s, 450-520 s) and confidence stays near the
+  threshold: cautious when input is unreliable. Two consecutive unnecessary
+  detaches at 270-276 s: 4.5 s one caught (P=0.66), 1.6 s one missed (P=0.07;
+  ~8 frames at 5 fps). No false alarms; redo attach after the mistakes scored
+  0.42 (below threshold). Step model also missed the 1.6 s detach.

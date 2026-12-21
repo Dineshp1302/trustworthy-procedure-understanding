@@ -9,3 +9,4 @@ tqdm
 streamlit
 pytest
 huggingface_hub
+plotly
