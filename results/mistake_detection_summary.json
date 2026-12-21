@@ -1,0 +1,77 @@
+{
+  "base_rate_test_pct": 19.3,
+  "table": {
+    "AUROC": {
+      "duration only": "66.7 \u00b1 0.0",
+      "hands + model": "84.0 \u00b1 0.0",
+      "context, past only": "80.4 \u00b1 0.0",
+      "hands + past context": "86.4 \u00b1 0.0",
+      "annotation context": "96.7 \u00b1 0.0",
+      "all": "97.1 \u00b1 0.0"
+    },
+    "AUPRC": {
+      "duration only": "36.6 \u00b1 0.0",
+      "hands + model": "69.2 \u00b1 0.0",
+      "context, past only": "70.6 \u00b1 0.0",
+      "hands + past context": "77.0 \u00b1 0.0",
+      "annotation context": "88.0 \u00b1 0.0",
+      "all": "89.2 \u00b1 0.0"
+    },
+    "precision": {
+      "duration only": "31.3 \u00b1 0.0",
+      "hands + model": "65.3 \u00b1 0.0",
+      "context, past only": "98.6 \u00b1 0.0",
+      "hands + past context": "97.3 \u00b1 0.0",
+      "annotation context": "67.5 \u00b1 0.0",
+      "all": "65.0 \u00b1 0.0"
+    },
+    "recall": {
+      "duration only": "38.2 \u00b1 0.0",
+      "hands + model": "58.1 \u00b1 0.0",
+      "context, past only": "52.2 \u00b1 0.0",
+      "hands + past context": "53.7 \u00b1 0.0",
+      "annotation context": "97.8 \u00b1 0.0",
+      "all": "95.6 \u00b1 0.0"
+    },
+    "F1": {
+      "duration only": "34.4 \u00b1 0.0",
+      "hands + model": "61.5 \u00b1 0.0",
+      "context, past only": "68.3 \u00b1 0.0",
+      "hands + past context": "69.2 \u00b1 0.0",
+      "annotation context": "79.9 \u00b1 0.0",
+      "all": "77.4 \u00b1 0.0"
+    },
+    "recall_unnecessary": {
+      "duration only": "57.5 \u00b1 0.0",
+      "hands + model": "82.2 \u00b1 0.0",
+      "context, past only": "97.3 \u00b1 0.0",
+      "hands + past context": "98.6 \u00b1 0.0",
+      "annotation context": "100.0 \u00b1 0.0",
+      "all": "100.0 \u00b1 0.0"
+    },
+    "recall_wrong_order": {
+      "duration only": "17.1 \u00b1 0.0",
+      "hands + model": "37.1 \u00b1 0.0",
+      "context, past only": "0.0 \u00b1 0.0",
+      "hands + past context": "2.9 \u00b1 0.0",
+      "annotation context": "97.1 \u00b1 0.0",
+      "all": "94.3 \u00b1 0.0"
+    },
+    "recall_wrong_position": {
+      "duration only": "15.0 \u00b1 0.0",
+      "hands + model": "15.0 \u00b1 0.0",
+      "context, past only": "0.0 \u00b1 0.0",
+      "hands + past context": "0.0 \u00b1 0.0",
+      "annotation context": "90.0 \u00b1 0.0",
+      "all": "85.0 \u00b1 0.0"
+    },
+    "recall_consequential": {
+      "duration only": "12.5 \u00b1 0.0",
+      "hands + model": "37.5 \u00b1 0.0",
+      "context, past only": "0.0 \u00b1 0.0",
+      "hands + past context": "0.0 \u00b1 0.0",
+      "annotation context": "100.0 \u00b1 0.0",
+      "all": "87.5 \u00b1 0.0"
+    }
+  }
+}

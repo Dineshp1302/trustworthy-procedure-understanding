@@ -94,3 +94,19 @@
   quality gate (flag recordings with > ~20% hand frames untracked).
 - Per-recording mean confidence vs accuracy: Spearman 0.74 (vs 0.49 for
   tracking quality): useful "review this recording" signal.
+
+## Day 11: mistake detection (segments given; test = unseen toys; 19.3% mistakes)
+- Duration only: AUROC 66.7, AUPRC 36.6.
+- Hands + model (observable): AUROC 84.0, AUPRC 69.2, P 65 / R 58, F1 61.5.
+  Recall: unnecessary 82%, wrong order 37%, wrong position 15%.
+- Annotation context incl. future: AUROC 96.7 -> LEAKAGE: "same parts handled
+  again later" reads the answer from the later correction.
+- Context, past only: AUROC 80.4, P 98.6 / R 52.2 = essentially the rule
+  "detach during assembly = mistake": catches 97% of unnecessary actions,
+  0% of wrong order/position. Precision is inflated because corrections
+  (also detaches) are excluded from evaluation.
+- Hands + past context: AUROC 86.4, AUPRC 77.0 (best non-leaking).
+- Takeaway: "shouldn't have happened" is easy; "right action, wrong time or
+  place" needs object identity + protocol knowledge (object positions from CV).
+- Classifier is deterministic (std 0 across seeds); per-type recalls rest on
+  few test examples (wrong position, consequential) -> treat as rough.
