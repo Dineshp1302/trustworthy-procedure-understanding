@@ -81,3 +81,16 @@
   (48 recordings). Worse real tracking -> worse results (could be partly toy
   difficulty).
 - Operating envelope: trust when < ~20% hand frames missing and error < ~1 cm.
+
+## Day 10: calibration and abstention (test, 3 seeds; T and threshold fit on clean val)
+- Temperatures 1.14-1.70 (raw model overconfident). Clean ECE 8.5 -> 3.0;
+  mean confidence 70.6 vs accuracy 71.9.
+- Abstention: acc@50% coverage 85.7 (vs 71.9 overall). 85%-target threshold
+  from val gives 85.0% acc on test at 54% coverage: transfers to unseen toys.
+- 20% occlusion: confidence drops (60.7) with accuracy (65.6); same threshold
+  answers 34% of frames at 84.8% acc. 20 mm jitter: 47% at 83.3%.
+- 50% occlusion: overconfident (conf 46.4 vs acc 34.8), threshold gives 66.0%
+  at 8% coverage. Calibration breaks under severe shift -> add a tracking-
+  quality gate (flag recordings with > ~20% hand frames untracked).
+- Per-recording mean confidence vs accuracy: Spearman 0.74 (vs 0.49 for
+  tracking quality): useful "review this recording" signal.

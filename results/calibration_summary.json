@@ -1,0 +1,66 @@
+{
+  "table": {
+    "acc": {
+      "clean": "71.9 \u00b1 0.8",
+      "occlusion 20%": "65.6 \u00b1 2.8",
+      "occlusion 50%": "34.8 \u00b1 9.7",
+      "jitter 20 mm": "65.0 \u00b1 6.9"
+    },
+    "mean_conf": {
+      "clean": "70.6 \u00b1 0.3",
+      "occlusion 20%": "60.7 \u00b1 1.4",
+      "occlusion 50%": "46.4 \u00b1 1.2",
+      "jitter 20 mm": "67.0 \u00b1 7.1"
+    },
+    "ECE_before": {
+      "clean": "8.5 \u00b1 4.5",
+      "occlusion 20%": "7.6 \u00b1 4.7",
+      "occlusion 50%": "22.9 \u00b1 16.1",
+      "jitter 20 mm": "12.3 \u00b1 5.1"
+    },
+    "ECE_after": {
+      "clean": "3.0 \u00b1 1.0",
+      "occlusion 20%": "5.5 \u00b1 1.1",
+      "occlusion 50%": "12.4 \u00b1 7.7",
+      "jitter 20 mm": "4.1 \u00b1 1.1"
+    },
+    "AURC": {
+      "clean": "15.2 \u00b1 0.1",
+      "occlusion 20%": "19.0 \u00b1 2.3",
+      "occlusion 50%": "51.8 \u00b1 12.8",
+      "jitter 20 mm": "19.8 \u00b1 3.9"
+    },
+    "acc@90%": {
+      "clean": "75.5 \u00b1 0.5",
+      "occlusion 20%": "69.8 \u00b1 3.1",
+      "occlusion 50%": "37.0 \u00b1 10.9",
+      "jitter 20 mm": "68.5 \u00b1 7.4"
+    },
+    "acc@80%": {
+      "clean": "78.9 \u00b1 0.4",
+      "occlusion 20%": "73.3 \u00b1 2.8",
+      "occlusion 50%": "39.1 \u00b1 12.0",
+      "jitter 20 mm": "71.4 \u00b1 7.1"
+    },
+    "acc@50%": {
+      "clean": "85.7 \u00b1 0.3",
+      "occlusion 20%": "81.9 \u00b1 2.1",
+      "occlusion 50%": "46.0 \u00b1 14.9",
+      "jitter 20 mm": "80.7 \u00b1 4.2"
+    },
+    "sel_coverage": {
+      "clean": "54.2 \u00b1 13.4",
+      "occlusion 20%": "34.3 \u00b1 10.7",
+      "occlusion 50%": "7.5 \u00b1 5.2",
+      "jitter 20 mm": "46.7 \u00b1 27.1"
+    },
+    "sel_acc": {
+      "clean": "85.0 \u00b1 2.7",
+      "occlusion 20%": "84.8 \u00b1 3.3",
+      "occlusion 50%": "66.0 \u00b1 17.7",
+      "jitter 20 mm": "83.3 \u00b1 5.7"
+    }
+  },
+  "recording_conf_acc_spearman": 0.735,
+  "target_acc": 0.85
+}
